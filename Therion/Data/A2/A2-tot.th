@@ -3,4 +3,10 @@ encoding  utf-8
 survey A2 -title "A2"
 
 input data/A2_250910.th
+
+##### Assemblage du 24/12/2026 #####
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate Ad1-13-2@A2_250910 Ad1-7@A2_250910  # bouclage [0.4 m avant]
+
 endsurvey

@@ -1,0 +1,303 @@
+encoding utf-8
+# Coupe développée « Chevalier_Puits_Edmond » reprise de Coupe Edmond 230819-part.cav. Le sens de chaque visée est déduit du dessin.
+survey Chevalier_Puits_Edmond -title "Chevalier_Puits_Edmond"
+  centerline
+    fix C38-10 723934.65 5021413.26 1611.60
+    extend start C38-10
+    units length meter
+    units compass clino degree
+    data normal from to length compass clino
+    extend left
+    C38-10 C38-11 23.340 71.98 0.80
+    C38-11 C38-12 19.540 87.78 9.70
+    extend right
+    C38-12 C38-13 2.910 96.08 32.90
+    C38-13 C38-14 13.130 83.88 26.20
+    C38-14 C38-15 16.980 108.18 13.10
+    extend left
+    C38-15 C38-15-1 10.060 63.58 16.90
+    C38-15 C38-15-a1 13.580 95.38 3.90
+    C38-15 C38-16 14.110 215.49 11.20
+    C38-15-1 C38-15-2 7.420 64.98 21.50
+    C38-15-1 C38-15-1-1 5.850 268.93 85.00
+    extend right
+    C38-15-a1 C38-15-a2 6.400 60.98 -4.50
+    extend left
+    C38-16 C38-17 4.690 249.49 8.90
+    extend right
+    C38-15-2 C38-15-3 6.610 32.98 24.70
+    extend left
+    C38-15-1-1 C38-15-1-2 15.510 298.33 66.60
+    extend right
+    C38-15-a2 C38-15-a3 6.700 54.88 -3.40
+    extend left
+    C38-17 C38-18 17.350 241.09 15.40
+    C38-17 C38-17a 3.000 259.35 0.00
+    extend right
+    C38-15-3 C38-15-4 5.010 46.48 -7.30
+    C38-15-3 C38-15-3-1 6.350 277.83 57.00
+    C38-15-1-2 C38-15-1-3 12.770 357.93 79.20
+    C38-15-a3 C38-15-a4 7.580 54.28 14.10
+    extend left
+    C38-15-a3 C38-15-a3-1 6.960 74.58 56.40
+    C38-18 C38-19 14.000 236.59 -2.70
+    C38-17a C38-17-1 7.390 280.45 66.30
+    extend right
+    C38-15-4 C38-15-5 5.650 41.78 12.70
+    C38-15-3-1 C38-15-3-2 16.480 324.73 73.70
+    C38-15-1-3 C38-15-1-4 25.210 290.43 75.50
+    C38-15-a4 C38-15-a5 5.700 57.28 5.70
+    C38-15-a3-1 C38-15-a3-2 2.800 96.48 -1.10
+    extend left
+    C38-19 C38-20 4.070 306.19 37.30
+    C38-17-1 C38-17-2 2.870 160.95 20.90
+    extend right
+    C38-15-5 C38-15-6 3.270 62.58 -31.50
+    extend left
+    C38-15-3-2 C38-15-3-3 3.350 356.43 65.60
+    extend right
+    C38-15-1-4 C38-15-1-5 19.360 346.23 64.30
+    C38-15-a5 C38-15-a6 2.890 40.68 31.20
+    C38-15-a3-2 C38-15-a3-3 1.790 112.58 -18.20
+    extend left
+    C38-20 C38-21 5.660 259.79 29.70
+    extend right
+    C38-17-2 C38-17-3 20.800 302.55 72.70
+    C38-15-3-3 C38-15-3-4 12.748 259.61 75.10
+    extend left
+    C38-15-1-5 C38-15-1-6 14.600 297.03 68.00
+    extend right
+    C38-15-a6 C38-15-a7 3.240 59.08 14.80
+    C38-15-a3-3 C38-15-a3-4 1.670 90.98 1.10
+    extend left
+    C38-21 C38-22 5.800 189.09 3.90
+    extend right
+    C38-17-3 C38-17-4 14.750 331.55 80.50
+    C38-15-3-4 C38-15-3-5 8.282 289.04 82.55
+    extend left
+    C38-15-1-6 C38-15-1-7 5.310 252.93 53.50
+    extend right
+    C38-15-a7 C38-15-a8 3.240 79.08 -60.20
+    C38-15-a7 C38-15-a7-1 3.290 334.83 58.50
+    extend left
+    C38-22 C38-22-1a 22.130 231.39 43.40
+    extend right
+    C38-22 C38-23 0.950 154.29 -23.10
+    extend left
+    C38-22 C38-22-1 14.340 195.29 57.60
+    C38-17-4 C38-17-5 22.340 311.65 72.70
+    C38-15-3-5 C38-15-3-6 5.862 343.86 33.48
+    extend right
+    C38-15-1-7 C38-15-1-8 2.770 318.33 56.00
+    C38-15-a8 C38-15-a9 2.280 76.78 1.20
+    extend left
+    C38-15-a7-1 C38-15-a7-2 7.990 313.13 58.20
+    extend right
+    C38-23 C38-24 3.380 122.99 -19.30
+    extend left
+    C38-22-1 C38-22-2 1.000 157.19 0.00
+    C38-15-3-6 C38-15-3-7 35.410 240.63 86.50
+    extend right
+    C38-15-3-6 Ed1 5.846 98.22 18.28
+    extend left
+    C38-15-1-8 C38-15-1-9 1.790 270.03 74.70
+    extend right
+    C38-15-a9 C38-15-a10 2.780 26.38 -26.20
+    extend left
+    C38-15-a9 C38-15-a9-1 6.590 134.08 34.90
+    extend right
+    C38-15-a7-2 C38-15-a7-3 4.180 312.93 63.00
+    extend left
+    C38-24 C38-25 8.710 111.19 -55.80
+    C38-22-2 C38-22-3 14.600 218.19 -4.00
+    C38-15-3-7 C38-15-3-8 3.050 264.83 19.50
+    Ed1 Ed2 1.513 26.27 -15.84
+    C38-15-1-9 C38-15-1-10 3.200 215.43 -38.40
+    extend right
+    C38-15-a10 C38-15-a11 2.240 58.68 25.70
+    C38-15-a9-1 C38-15-a9-2 8.140 125.18 -7.70
+    extend left
+    C38-15-a7-3 C38-15-a7-4 9.460 275.93 63.00
+    extend right
+    C38-25 C38-26 8.580 88.79 -16.70
+    C38-22-3 C38-22-4 6.900 108.19 5.00
+    C38-15-3-8 C38-15-3-9 2.040 221.63 -1.90
+    Ed2 Ed2-1 16.179 347.92 74.12
+    Ed2 Ed3 6.250 70.80 -49.20
+    extend left
+    C38-15-1-10 C38-15-1-11 2.370 220.03 -23.70
+    extend right
+    C38-15-a11 C38-15-a12 3.060 60.88 33.20
+    C38-26 C38-27 7.290 117.49 -5.40
+    extend left
+    C38-15-3-9 C38-15-3-10 2.280 186.23 3.40
+    Ed2-1 Ed2-2 10.450 311.49 52.48
+    Ed3 Ed4 2.660 83.20 64.80
+    C38-15-1-11 C38-15-1-12 4.930 305.33 68.70
+    extend right
+    C38-15-1-11 C38-15-1-11a 1.530 72.23 18.10
+    C38-15-a12 C38-15-a13 6.620 66.88 -15.50
+    extend left
+    C38-27 C38-28 9.540 201.99 7.50
+    extend right
+    C38-15-3-10 C38-15-3-11 2.280 185.63 3.30
+    extend left
+    Ed2-2 Ed2-3 0.663 229.49 -10.13
+    extend right
+    Ed2-2 Ed2-2-1 11.780 24.41 69.30
+    Ed4 Ed5 5.530 11.20 42.70
+    extend left
+    C38-15-1-11a C38-15-1-11b 1.410 157.93 15.70
+    extend right
+    C38-15-a13 C38-15-a14 7.160 41.18 14.00
+    C38-15-3-11 C38-15-3-12 3.280 265.43 9.80
+    extend left
+    Ed2-3 Ed2-4 2.586 242.15 -39.27
+    extend right
+    Ed2-2-1 Ed2-2-2 6.790 57.11 43.80
+    Ed5 Ed6 2.940 63.60 46.70
+    C38-15-1-11b C38-15-1-11c 2.310 90.63 -1.90
+    C38-15-a14 C38-15-a15 7.400 47.28 -14.50
+    extend left
+    C38-15-3-12 C38-15-3-13 4.300 244.13 4.20
+    extend right
+    Ed2-4 Ed2-5 12.147 160.55 -79.26
+    Ed6 Ed7 3.810 34.50 2.90
+    C38-15-a15 C38-15-a16 7.660 42.58 -2.70
+    C38-15-3-13 C38-15-3-14 1.340 259.52 -49.70
+    Ed2-5 Ed2-6 3.318 62.75 -21.48
+    Ed7 Ed8 1.380 87.40 1.40
+    extend left
+    C38-15-a16 C38-15-a17 2.280 43.78 28.00
+    extend right
+    C38-15-3-14 C38-15-3-15 1.830 241.32 3.20
+    extend left
+    Ed2-6 Ed2-7 2.899 177.20 -48.87
+    extend right
+    Ed8 Ed9 5.560 59.90 -44.50
+    extend left
+    C38-15-a17 C38-15-a18 7.100 44.58 8.70
+    extend right
+    C38-15-3-15 C38-15-3-16 1.710 340.22 10.90
+    extend left
+    Ed2-7 Ed2-8 2.567 238.57 -70.99
+    Ed9 Ed10 1.870 63.20 57.10
+    extend right
+    C38-15-a18 C38-15-a19 4.790 55.28 14.10
+    extend left
+    C38-15-3-16 C38-15-3-17 1.700 264.12 -0.40
+    extend right
+    Ed2-8 Ed2-9 8.372 98.42 -78.28
+    Ed10 Ed10-1 5.100 26.40 5.80
+    Ed10 Ed11 15.980 93.50 -76.90
+    C38-15-a19 C38-15-a20 2.660 329.28 38.30
+    extend left
+    C38-15-3-17 C38-15-3-18 2.610 186.72 17.00
+    extend right
+    Ed2-9 Ed2-10 4.340 0.19 -74.10
+    Ed10-1 Ed10-2 13.660 18.40 70.80
+    Ed11 Ed12 27.200 129.00 -75.80
+    extend left
+    C38-15-a20 C38-15-a21 4.790 263.48 -3.50
+    C38-15-3-18 C38-15-3-19 8.140 237.52 9.40
+    Ed2-10 Ed2-11 4.011 163.16 -58.82
+    Ed10-2 Ed10-3 6.930 296.70 64.50
+    Ed12 Ed13 12.000 241.00 32.00
+    C38-15-3-19 C38-15-3-20 3.300 235.32 40.80
+    Ed2-11 Ed2-12 3.443 215.12 -59.79
+    Ed10-3 Ed10-4 11.210 321.10 73.80
+    Ed13 Ed14 6.340 234.00 35.60
+    C38-15-3-20 C38-15-3-21 5.200 240.92 0.40
+    extend right
+    Ed2-12 Ed2-13 18.171 127.89 -74.12
+    extend left
+    Ed10-4 Ed10-5 16.770 307.80 81.80
+    extend right
+    Ed10-4 Ed10-4-1 7.020 92.21 -10.20
+    extend left
+    Ed14 Ed15 3.390 240.90 -7.70
+    extend right
+    C38-15-3-21 C38-15-3-22 3.370 126.12 -77.40
+    extend left
+    Ed2-13 Ed2-14 7.652 190.63 61.62
+    Ed10-5 Ed10-6 4.530 29.50 82.80
+    extend right
+    Ed10-4-1 Ed10-4-2 14.180 66.21 -61.70
+    extend left
+    Ed15 Ed16 7.690 235.20 23.90
+    C38-15-3-22 C38-15-3-23 2.480 211.12 -34.60
+    Ed10-6 Ed10-7 6.090 157.30 31.50
+    extend right
+    Ed10-6 Ed10-6-1 10.050 58.81 70.10
+    Ed10-4-2 Ed10-4-3 8.480 49.31 21.90
+    C38-15-3-23 C38-15-3-24 5.880 61.12 -64.10
+    Ed10-7 Ed10-8 6.650 127.20 72.30
+    extend left
+    Ed10-6-1 Ed10-6-2 2.180 167.51 55.80
+    extend right
+    Ed10-4-3 Ed10-4-4 4.830 62.11 4.80
+    C38-15-3-24 C38-15-3-25 17.470 130.62 -82.70
+    extend left
+    Ed10-8 Ed10-9 2.720 156.21 6.50
+    extend right
+    Ed10-6-2 Ed10-6-3 5.020 87.51 27.10
+    Ed10-4-4 Ed10-4-5 15.990 55.21 -74.10
+    Ed10-9 Ed10-10 10.890 356.01 81.40
+    Ed10-6-3 Ed10-6-4 3.410 72.21 22.00
+    extend left
+    Ed10-4-5 Ed10-4-6 9.510 172.11 -47.80
+    extend right
+    Ed10-6-4 Ed10-6-5 4.060 70.41 12.60
+    extend left
+    Ed10-4-6 Ed10-4-7 6.050 197.11 -50.00
+    extend right
+    Ed10-6-5 Ed10-6-6 3.070 352.21 -67.80
+    Ed10-4-7 Ed10-4-8 7.450 129.11 -68.10
+    extend left
+    Ed10-6-6 Ed10-6-7 3.060 202.21 81.70
+    extend right
+    Ed10-4-8 Ed10-4-9 18.920 59.11 -80.90
+    extend left
+    Ed10-6-7 Ed10-6-8 6.290 293.61 59.90
+    Ed10-4-9 Ed10-4-10 3.280 239.51 -6.80
+    Ed10-4-10 Ed10-4-11 10.170 220.91 -42.30
+  endcenterline
+
+  input Chevalier_Puits_Edmond.th2
+
+map M-Chevalier_Puits_Edmond
+  CD-Chevalier_Puits_Edmond-1
+  CD-Chevalier_Puits_Edmond-2
+  CD-Chevalier_Puits_Edmond-3
+  CD-Chevalier_Puits_Edmond-4
+  CD-Chevalier_Puits_Edmond-5
+  CD-Chevalier_Puits_Edmond-6
+  CD-Chevalier_Puits_Edmond-7
+  CD-Chevalier_Puits_Edmond-8
+  CD-Chevalier_Puits_Edmond-11
+  CD-Chevalier_Puits_Edmond-13
+  CD-Chevalier_Puits_Edmond-15
+  CD-Chevalier_Puits_Edmond-16
+  break
+  CD-Chevalier_Puits_Edmond-9
+  CD-Chevalier_Puits_Edmond-10
+  CD-Chevalier_Puits_Edmond-12
+  CD-Chevalier_Puits_Edmond-14
+  CD-Chevalier_Puits_Edmond-21
+  CD-Chevalier_Puits_Edmond-23
+  CD-Chevalier_Puits_Edmond-25
+  CD-Chevalier_Puits_Edmond-26
+  break
+  CD-Chevalier_Puits_Edmond-17
+  CD-Chevalier_Puits_Edmond-18
+  break
+  CD-Chevalier_Puits_Edmond-19
+  break
+  CD-Chevalier_Puits_Edmond-20
+  break
+  CD-Chevalier_Puits_Edmond-22
+  break
+  CD-Chevalier_Puits_Edmond-24
+endmap
+
+endsurvey

@@ -2,7 +2,23 @@ encoding  utf-8
 
 survey Reconciliation -title "Réseau reconciliation"
    input data/Réconciliation_251103.th
+   input data/Reconciliation_260718.th
 
+##### Assemblage du 24/12/2026 #####
+
+# --- Raccords entre séances (même station)
+equate Rec35@Reconciliation_260718 Rec35@Reconciliation_251103
+equate Rec37@Reconciliation_260718 Rec37@Reconciliation_251103
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate Rec5@Reconciliation_251103 Rec2-3@Reconciliation_251103  # bouclage [0.1 m avant]
+equate Rec7-8@Reconciliation_251103 Rec12@Reconciliation_251103  # bouclage galerie en bas [0.2 m avant]
+equate Rec33a@Reconciliation_251103 Rec30-3@Reconciliation_251103  # marqué, bouclage avec galerie de droite [0.3 m avant]
+equate Rec35@Reconciliation_260718 Rec37-1-3@Reconciliation_260718  # marqué à gauche , rivière, amont et aval [0.5 m avant]
+equate Rec44@Reconciliation_251103 Rec37-6@Reconciliation_260718  # marqué à gauche, au-dessus, puits actif équipé, Chazalet [0.7 m avant]
+equate Rec35-6@Reconciliation_260718 Rec30-7@Reconciliation_251103  # bouclage sur Rec30-7 [0.5 m avant]
+equate Rec37-1-3@Reconciliation_260718 Rec37-2-9@Reconciliation_260718  # bouclage sur Rec35 [0.2 m avant]
+equate Re1-8-3-14@Reconciliation_251103 Rec2-3@Reconciliation_251103  # bouclage sur galerie réconciliation, amont pique-nique [0.2 m avant]
 
 endsurvey
 

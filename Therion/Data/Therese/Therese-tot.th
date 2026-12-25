@@ -4,6 +4,7 @@ survey Therese -title "Therese"
 
 input data/Therese_240826_N.th
 input data/Thérèse_240909.th
+input data/Therese_250823.th
 
 equate T106@Therese_240909 T106@Therese_240826_N
 equate T210@Therese_240909 T210@Therese_240826_N
@@ -14,5 +15,16 @@ equate T7-14-4@Therese_240826_N T9@Therese_240826_N
 equate T35@Therese_240826_N T7-4-20@Therese_240826_N
 equate T52-1-2@Therese_240826_N T36-7@Therese_240826_N
 equate T57-10@Therese_240909 T52-14@Therese_240826_N
+
+##### Assemblage du 24/12/2026 #####
+
+# --- Raccords entre séances (même station)
+equate T102@Therese_250823 T102@Therese_240826_N
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate T102-6@Therese_250823 T106-4@Therese_240909  # jonction sur T106-4 [2.0 m avant]
+
+# --- Bouclages d'après le commentaire TopoDroid et la position (séances absentes de TopoCalc'R)
+equate T48-2@Therese_240826_N T39@Therese_240826_N  # bouclage sur le bout de la MC T39 [0.6 m avant]
 
 endsurvey

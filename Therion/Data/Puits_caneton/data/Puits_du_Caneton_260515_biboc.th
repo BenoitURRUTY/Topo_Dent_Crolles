@@ -1,0 +1,53 @@
+encoding utf-8
+# 2026.06.09 created by TopoDroid v 6.4.10
+
+survey Puits_du_Caneton_260515_biboc -title "Puits du Caneton 260515 biboc"
+    # depuis carrefour galerie sans nom 
+
+  centerline
+    date 2026.05.14 
+    # team Barnabé Antoine Côme Nicolas 
+    units length meter
+    units compass clino degree
+    data normal from to length compass clino
+    extend left
+    14 Biboc15 3.09 112.0 10.0
+    extend right
+    Biboc15 Biboc16 4.85 15.0 0.0
+    extend left
+    Biboc16 Biboc17 6.87 112.0 -70.0
+    Biboc17 Biboc18 17.44 140.0 0.0
+    Biboc18 Biboc19 4.30 174.0 -15.0
+    Biboc19 Biboc20 4.53 125.0 -15.0
+    extend vertical
+    Biboc20 Biboc21 3.80 91.0 -15.0
+    extend right
+    Biboc21 Biboc22 0.72 295.0 0.0
+    extend left
+    Biboc22 Biboc23 6.89 142.0 -15.0
+    Biboc23 Biboc24 2.33 110.0 -5.0
+    Biboc24 Biboc25 6.64 230.0 0.0
+    Biboc25 Biboc26 3.00 195.0 0.0
+    extend right
+    Biboc26 Biboc27 18.69 180.0 -90.0
+    extend left
+    Biboc27 Biboc28 9.73 103.0 -15.0
+    Biboc28 Biboc29 4.15 256.0 -15.0
+    Biboc29 Biboc30 2.41 170.0 -10.0
+    Biboc30 Biboc31 4.38 249.0 -15.0
+    Biboc31 Biboc32 2.88 259.0 -60.0
+    Biboc32 Biboc33 7.09 234.0 0.0
+    Biboc33 Biboc34 8.89 250.0 -60.0
+  endcenterline
+
+  # input "Puits_du_Caneton_260515_biboc-1p.th2"
+  # input "Puits_du_Caneton_260515_biboc-1s.th2"
+
+  # map m1p -projection plan
+  #   Puits_du_Caneton_260515_biboc-1p
+  # endmap
+  # map m1s -projection extended
+  #   Puits_du_Caneton_260515_biboc-1s
+  # endmap
+
+endsurvey

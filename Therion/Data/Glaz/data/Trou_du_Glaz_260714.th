@@ -1,0 +1,43 @@
+encoding utf-8
+# 2026.12.24 séance extraite de Trou_du_Glaz_261115.zip (TopoDroid)
+
+survey Trou_du_Glaz_260714 -title "Trou du Glaz 260714"
+
+  centerline
+    date 2026.07.14
+    # team Nico Siloé Arthur
+    units length meter
+    units compass clino degree
+    data normal from to length compass clino
+    extend vertical
+  # trou de pulse du bas au-dessus du puits
+    G177.1 G177.1.1 0.95 253.1 59.1
+    extend right
+  # vernis sur bloc au sol à l'aplomb du puits
+    G177.1.1 G177.1.2 24.38 10.8 -88.2
+    G177.1.2 . 0.43 189.8 16.9
+    G177.1.2 . 1.82 233.9 19.3
+    G177.1.2 . 2.15 258.9 19.7
+    G177.1.2 . 2.29 255.8 4.2
+    G177.1.2 . 2.64 268.5 14.9
+    G177.1.2 . 3.59 261.7 10.2
+    G177.1.2 . 3.54 277.7 22.0
+    G177.1.2 . 2.72 297.3 23.5
+    G177.1.2 . 2.25 319.7 36.6
+    extend vertical
+  # fin sur faille bouchée des 2 côtés. micro-départs au sol sans espoir
+    G177.1.2 G177.1.3 4.57 71.4 59.0
+    G177.1.3 . 1.55 340.8 0.0
+    G177.1.3 . 1.80 30.1 7.2
+    G177.1.3 . 4.63 61.6 21.2
+    G177.1.3 . 2.98 77.1 25.6
+    G177.1.3 . 1.19 153.3 34.1
+    G177.1.3 . 1.73 222.3 5.8
+    G177.1.3 . 1.93 296.5 -6.2
+    G177.1.3 . 1.79 342.6 -7.2
+    G177.1.3 . 1.18 284.5 -22.7
+    G177.1.3 . 1.01 307.4 -49.0
+    G177.1.3 . 1.14 12.3 -60.0
+  endcenterline
+
+endsurvey

@@ -9,6 +9,14 @@ input Data/Guiers_Mort_251108.th
 input Data/Guiers_Mort_260413.th
 input Data/Guiers_Mort_260426.th
 
+# --- ajouts du 24/12/2026 : une séance par fichier
+input Data/Guiers_Mort_260514_seance.th
+input Data/Guiers_Mort_260523_seance.th
+input Data/Guiers_Mort_260621.th
+input Data/Guiers_Mort_260905.th
+input Data/Guiers_Mort_261121.th
+input ../Puits_caneton/Data/Puits_du_Caneton_260515_biboc.th # visées estimées (azimuts et pentes arrondis)
+
 
 equate S127@Guiers_Mort_240505 S127@Guiers_Mort_251025
 equate S128@Guiers_Mort_240505 S128@Guiers_Mort_251025
@@ -75,5 +83,76 @@ equate S76-16-42-25@Guiers_Mort_260426 S76-16-25-3@Guiers_Mort_260426
 # equate  Gm49@Guiers_Mort_250815  Gm49@Guiers_Mort_240505
 # equate Gm153@Guiers_Mort_250815 Gm153@Guiers_Mort_240505
 
+##### Assemblage du 24/12/2026 #####
+
+# --- Raccords entre séances (même station)
+equate S98@Guiers_Mort_260514 S98@Guiers_Mort_240505
+equate Gm0@Guiers_Mort_260523 Gm0@Guiers_Mort_240505
+equate S98-14@Guiers_Mort_260523 S98-14@Guiers_Mort_260514
+equate S98-17@Guiers_Mort_260523 S98-17@Guiers_Mort_260514
+equate S98-25@Guiers_Mort_260523 S98-25@Guiers_Mort_260514
+equate Gm108-5@Guiers_Mort_260621 Gm108-5@Guiers_Mort_240505
+equate S76-16-52@Guiers_Mort_260905 S76-16-52@Guiers_Mort_260413
+equate S98-14-17@Guiers_Mort_260905 S98-14-17@Guiers_Mort_260523
+equate Gm129@Guiers_Mort_261121 Gm129@Guiers_Mort_240505
+equate Gm150-8@Guiers_Mort_261121 Gm150-8@Guiers_Mort_240505
+equate Gm91-12@Guiers_Mort_261121 Gm91-12@Guiers_Mort_240505
+equate 14@Puits_du_Caneton_260515_biboc S98-39@Guiers_Mort_260514  # fond du puits du Caneton : station 14 du premier lever = S98-39
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate Gm12@Guiers_Mort_240505 Gm18-7@Guiers_Mort_240505  # marqué pointe d'un gros bloc [1.1 m avant]
+equate Gm17-2@Guiers_Mort_240505 Gm29-17@Guiers_Mort_240505  # marqué à droite, descente vers le siphon, départ en face en hauteur à  [1.8 m avant]
+equate S44-3@Guiers_Mort_240505 S44-a4@Guiers_Mort_240505  # bouclage [0.2 m avant]
+equate S47@Guiers_Mort_240505 S49-4@Guiers_Mort_240505  # bouclage [0.3 m avant]
+equate S76-16-30-a5@Guiers_Mort_260413 S76-16-31@Guiers_Mort_260413  # marqué, bouclage [0.1 m avant]
+equate S76-16-35@Guiers_Mort_260413 S76-16-30-8@Guiers_Mort_260413  # bouclage cailloux en sortie de galerie [0.3 m avant]
+equate S76-16-30-2-5@Guiers_Mort_260426 S76-16-30-8@Guiers_Mort_260413  # bouclage [0.3 m avant]
+equate S76-35-1@Guiers_Mort_240505 S76-37-3@Guiers_Mort_240505  # marqué au sommet du puits [0.4 m avant]
+equate S76-63-6@Guiers_Mort_240505 S76-64-3@Guiers_Mort_240505  # bouclage [0.3 m avant]
+equate S84-3@Guiers_Mort_240505 S84-5-2@Guiers_Mort_240505  # stalagmite au carrefour [0.0 m avant]
+equate S84-4-38-18@Guiers_Mort_240505 S93@Guiers_Mort_240505  # bouclage marqué PT [2.6 m avant]
+equate S98-3@Guiers_Mort_260514 S98-25-7@Guiers_Mort_260523  # marqué kairn au bord au carrefour [1.4 m avant]
+equate S98-17-17@Guiers_Mort_260514 S98-17-5-14-5@Guiers_Mort_260514  # marqué, la faille se pince mais pourrait continuer en hauteur [0.4 m avant]
+equate S98-14-1@Guiers_Mort_260523 S98-14-3-4@Guiers_Mort_260523  # marqué à droite, galerie à gauche [0.5 m avant]
+equate S98-14-11@Guiers_Mort_260523 S98-14-13-2@Guiers_Mort_260523  # bouclage [0.8 m avant]
+equate S99-1a@Guiers_Mort_240505 S101@Guiers_Mort_240505  # bouclage [0.3 m avant]
+equate S99-6a@Guiers_Mort_240505 S99-8-3@Guiers_Mort_240505  # bouclage [0.2 m avant]
+equate S99-10@Guiers_Mort_240505 S94-17a@Guiers_Mort_240505  # bouclage [1.3 m avant]
+equate S99-8-2a@Guiers_Mort_240505 S104@Guiers_Mort_240505  # bouclage [0.5 m avant]
+equate S99-8-4@Guiers_Mort_240505 S103@Guiers_Mort_240505  # bouclage [0.6 m avant]
+equate S99-3b@Guiers_Mort_240505 S102@Guiers_Mort_240505  # bouclage [0.3 m avant]
+equate S105@Guiers_Mort_240505 S94-16a@Guiers_Mort_240505  # bouclage [0.8 m avant]
+equate S107@Guiers_Mort_240505 S94-20a@Guiers_Mort_240505  # bouclage [0.8 m avant]
+equate S108@Guiers_Mort_240505 S94-17a@Guiers_Mort_240505  # bouclage [0.9 m avant]
+equate S110@Guiers_Mort_240505 S94-21a@Guiers_Mort_240505  # bouclage cailloux [1.0 m avant]
+equate S111@Guiers_Mort_240505 S94-23@Guiers_Mort_240505  # bouclage petite stalagmite non marquée [1.0 m avant]
+equate S94-7@Guiers_Mort_240505 S94-10-6@Guiers_Mort_240505  # marqué à gauche départ très étroit à droite [0.4 m avant]
+equate Gm34@Guiers_Mort_240505 Gm37-3@Guiers_Mort_240505  # départ à droite, marqué mur de droite en vert [0.4 m avant]
+equate Gm38-15-11@Guiers_Mort_251108 Gm42@Guiers_Mort_240505  # bouclage [0.1 m avant]
+equate Gm38-9-8-7@Guiers_Mort_240505 Gm38-9-14-2@Guiers_Mort_240505  # bouclage [0.3 m avant]
+equate Gm38-9-14-2@Guiers_Mort_240505 Gm38-9-14-6-a3@Guiers_Mort_240505  # marqué, départ à droite et à gauche en arrière [0.2 m avant]
+equate Gm45@Guiers_Mort_240505 Gm17-12-9@Guiers_Mort_240505  # galerie à droite point marqué à l'angle [1.5 m avant]
+equate Gm67@Guiers_Mort_240505 Gm91-18@Guiers_Mort_240505  # départ à gauche. marqué à droite [2.7 m avant]
+equate Gm82-6@Guiers_Mort_240505 Gm17-10-30@Guiers_Mort_240505  # bouclage sur Mm17-12-30 [1.5 m avant]
+equate Gm110@Guiers_Mort_240505 Gm108-3-6-3@Guiers_Mort_240505  # bouclage rivière [0.4 m avant]
+equate Gm116@Guiers_Mort_240505 Gm108-3-8@Guiers_Mort_240505  # bout de la chaîne [0.2 m avant]
+equate Gm115-3@Guiers_Mort_240505 Gm115-5-4@Guiers_Mort_240505  # bouclage [0.4 m avant]
+equate Gm115-5-2-3@Guiers_Mort_240505 Gm108-3-8@Guiers_Mort_240505  # bouclage chaîne [0.4 m avant]
+equate Gm142-11@Guiers_Mort_240505 Gm147@Guiers_Mort_240505  # marqué à l'angle du shunt [0.2 m avant]
+equate Gm142-15@Guiers_Mort_240505 Gm143@Guiers_Mort_240505  # bouclage [0.4 m avant]
+equate Gm157@Guiers_Mort_240505 Gm165-22@Guiers_Mort_240505  # vernis intérieur du virage, au sol à côté de la colonne. départ  gauch [0.7 m avant]
+equate Gma169@Guiers_Mort_240505 Gma176@Guiers_Mort_240505  # vernis au plafond du carrefour [0.1 m avant]
+equate Gma171-2@Guiers_Mort_240505 Gm165-5@Guiers_Mort_240505  # [0.5 m avant]
+equate Gm47-3@Guiers_Mort_240505 Gm17-12-4-4@Guiers_Mort_251108  # marqué sur un gros bloc départ à droite [2.4 m avant]
+equate Gm47-7@Guiers_Mort_240505 Gm17-12@Guiers_Mort_240505  # bouclage sur Gm17-12 [2.7 m avant]
+
+# --- Bouclages d'après le commentaire TopoDroid et la position (séances absentes de TopoCalc'R)
+equate Gm129-60@Guiers_Mort_261121 Gm129-13@Guiers_Mort_261121  # bouclage [1.5 m avant]
+equate Gm150-31-2a@Guiers_Mort_261121 Gm150-30@Guiers_Mort_261121  # bouclage [0.3 m avant]
+equate Gm150-40@Guiers_Mort_261121 Gm38-15@Guiers_Mort_251108  # bouclage sur Gm38-15 [1.0 m avant]
+equate Gm153-14-a3@Guiers_Mort_240505 Gm153-12@Guiers_Mort_240505  # bouclage [0.1 m avant]
+
+# --- À CONFIRMER : enlever le # pour activer
+# S84-4-70 : TopoCalc'R force un bouclage approximatif avec une station fictive Gm105-30 (visée non mesurée), non repris
 
 endsurvey

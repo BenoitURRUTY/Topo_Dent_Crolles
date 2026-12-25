@@ -1,0 +1,19 @@
+encoding utf-8
+source Auto_Glaz-Chevalier.th
+
+layout coupe
+  doc-title "Coupe développée Auto_Glaz-Chevalier"
+
+  base-scale 1 500
+  scale 1 1000
+  color map-fg [100 100 80]
+  transparency on
+  opacity 85
+  symbol-hide point station
+  legend off
+  scale-bar 100 m
+endlayout
+
+select M-Auto_Glaz-Chevalier@Auto_Glaz-Chevalier
+export map -proj extended -fmt esri -o Auto_Glaz-Chevalier_SIG
+export map -proj extended -layout coupe -o Auto_Glaz-Chevalier.pdf

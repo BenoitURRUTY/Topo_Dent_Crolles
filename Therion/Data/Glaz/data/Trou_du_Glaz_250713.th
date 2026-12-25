@@ -167,7 +167,8 @@ survey Trou_du_Glaz_250713 -title "Trou du Glaz 250713"
     Eb51-a14 . 0.94 338.3 21.6
     Eb51-a14 . 0.13 89.6 -1.1
     extend left
-    Eb51-a14 Eb51-a15 0.13 90.8 -0.6
+  # corrigé 24/12/2026 : visée erronée (0,13 m), renommée comme dans TopoDroid ; la vraie visée de remplacement (2,90 m) est dans Trou_du_Glaz_260913
+    Eb51-a14 Eb51-a15a 0.13 90.8 -0.6
     # extend auto
     Eb51-a15 . 0.59 339.6 78.5
     Eb51-a15 . 0.29 169.2 -85.5

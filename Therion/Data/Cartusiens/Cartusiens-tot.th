@@ -3,6 +3,8 @@ encoding  utf-8
 survey Cartusiens -title "Cartusiens"
   #  input Data/Cartusiens.th
    input Data/Cartusiens_250826.th
+   input Data/Cartusiens_260824.th
+   input Data/Cartusiens_260825.th
   #  input Data/Cartusiens_250913.th
 
 
@@ -17,6 +19,16 @@ survey Cartusiens -title "Cartusiens"
 
 # input Puits_neige-maps.th
 
+##### Assemblage du 24/12/2026 #####
+
+# --- Raccords entre séances (même station)
+equate Ca22@Cartusiens_260824 Ca22@Cartusiens_250826
+equate Ca27@Cartusiens_260824 Ca27@Cartusiens_250826
+equate Ca35@Cartusiens_260825 Ca35@Cartusiens_260824
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate Ca3-5-16@Cartusiens_250826 Ca3-25-1@Cartusiens_250826  # bouclage sur vernis du méandre remontant puit parrallele après tête de [3.8 m avant]
+equate Ca3-6-2@Cartusiens_250826 Ca3-11@Cartusiens_250826  # jonction après l'étroiture des assiettes Ca3-11 [1.0 m avant]
 
 endsurvey
 

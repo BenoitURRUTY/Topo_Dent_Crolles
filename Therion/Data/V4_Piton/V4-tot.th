@@ -3,4 +3,10 @@ encoding  utf-8
 survey V4 -title "V4"
 
 input data/V4_Piton_240902.th
+
+##### Assemblage du 24/12/2026 #####
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate Pi0-1@V4_Piton_240902 Pi0-1bis@V4_Piton_240902  # salle entrée basse [0.2 m avant]
+
 endsurvey

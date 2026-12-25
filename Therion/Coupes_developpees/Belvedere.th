@@ -1,0 +1,30 @@
+encoding utf-8
+# Coupe développée « Belvedere » reprise de Dent de Crolles 260926.cav. Le sens de chaque visée est déduit du dessin.
+survey Belvedere -title "Belvedere"
+  centerline
+    fix Be0 723990.06 5022622.85 1718.00
+    extend start Be0
+    units length meter
+    units compass clino degree
+    data normal from to length compass clino
+    extend left
+    Be0 Be1 5.830 248.54 -35.40
+    Be1 Be2 3.180 243.54 -50.60
+    Be2 Be3 5.190 224.24 -67.60
+    Be3 Be4 12.240 297.64 -79.90
+    Be4 Be5 8.910 213.44 -86.20
+    extend right
+    Be5 Be6 22.240 126.04 -78.60
+    extend left
+    Be6 Be7 8.500 308.84 -3.20
+    extend right
+    Be7 Be8 21.690 103.64 26.30
+  endcenterline
+
+  input Belvedere.th2
+
+map M-Belvedere
+  CD-Belvedere-1
+endmap
+
+endsurvey

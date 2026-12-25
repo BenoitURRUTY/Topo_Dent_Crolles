@@ -1,0 +1,11 @@
+encoding  utf-8
+map MP-puits_caneton-plan-tot -title "puits_caneton"
+  # SP-puits_caneton-1
+
+endmap
+
+
+map MC-puits_caneton-coupe-tot -title "puits_caneton"
+  # SC-puits_caneton-1
+
+endmap

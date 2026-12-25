@@ -1,0 +1,19 @@
+encoding utf-8
+source Frigo.th
+
+layout coupe
+  doc-title "Coupe développée Frigo"
+
+  base-scale 1 500
+  scale 1 1000
+  color map-fg [100 100 80]
+  transparency on
+  opacity 85
+  symbol-hide point station
+  legend off
+  scale-bar 100 m
+endlayout
+
+select M-Frigo@Frigo
+export map -proj extended -fmt esri -o Frigo_SIG
+export map -proj extended -layout coupe -o Frigo.pdf

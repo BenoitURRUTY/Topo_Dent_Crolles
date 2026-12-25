@@ -592,7 +592,7 @@ survey Guiers_Mort_251108 -title "Guiers Mort 251108"
   endcenterline
 
   equate Gm17-12-4-2b Gm17-12-6-3
-  equate Gm17-12-4-4 Gm 47-3
+  # equate Gm17-12-4-4 Gm 47-3  # désactivé : faute de frappe, repris dans Guiers-tot.th (Gm47-3@Guiers_Mort_240505)
   equate Gm38-12 Gm38-10-4
   equate Gm42 Gm38-15-11
   

@@ -3,4 +3,11 @@ encoding  utf-8
 survey Chien_fidele -title "Chien_fidele"
 
 input data/Chien_fidele_23xxxx.th
+input data/Chien_fidele_260825.th
+
+##### Assemblage du 24/12/2026 #####
+
+# --- Raccords entre séances (même station)
+equate Cf0@Chien_fidele_260825 Cf0@Chien_fidele  # entrée
+
 endsurvey

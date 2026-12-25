@@ -1,0 +1,57 @@
+encoding utf-8
+# Croquis TopoDroid des séances d'octobre et novembre 2026, absentes du .cav du 26/09/2026.
+# Quand les copains les auront dessinées dans TopoCalc'R, retirer l'appel de ce fichier.
+
+input Glaz_oct_nov_2026.th2
+input Guiers_261121.th2
+
+map M-Glaz_oct_nov_2026
+  TD-Glaz_oct_nov_2026-1
+  TD-Glaz_oct_nov_2026-3
+  TD-Glaz_oct_nov_2026-4
+  TD-Glaz_oct_nov_2026-8
+  TD-Glaz_oct_nov_2026-9
+  TD-Glaz_oct_nov_2026-12
+  TD-Glaz_oct_nov_2026-13
+  TD-Glaz_oct_nov_2026-14
+  break
+  TD-Glaz_oct_nov_2026-2
+  TD-Glaz_oct_nov_2026-5
+  TD-Glaz_oct_nov_2026-10
+  break
+  TD-Glaz_oct_nov_2026-6
+  break
+  TD-Glaz_oct_nov_2026-7
+  break
+  TD-Glaz_oct_nov_2026-11
+endmap
+
+map M-Guiers_261121
+  TD-Guiers_261121-1
+  TD-Guiers_261121-2
+  TD-Guiers_261121-3
+endmap
+
+map M-TopoDroid
+  TD-Glaz_oct_nov_2026-1
+  TD-Glaz_oct_nov_2026-3
+  TD-Glaz_oct_nov_2026-4
+  TD-Glaz_oct_nov_2026-8
+  TD-Glaz_oct_nov_2026-9
+  TD-Glaz_oct_nov_2026-12
+  TD-Glaz_oct_nov_2026-13
+  TD-Glaz_oct_nov_2026-14
+  TD-Guiers_261121-1
+  TD-Guiers_261121-2
+  TD-Guiers_261121-3
+  break
+  TD-Glaz_oct_nov_2026-2
+  TD-Glaz_oct_nov_2026-5
+  TD-Glaz_oct_nov_2026-10
+  break
+  TD-Glaz_oct_nov_2026-6
+  break
+  TD-Glaz_oct_nov_2026-7
+  break
+  TD-Glaz_oct_nov_2026-11
+endmap

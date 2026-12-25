@@ -18,7 +18,7 @@ equate A103@Chevalier_240608 A99-4@Chevalier_240608
 equate A87@Chevalier_240608 A96-7@Chevalier_240608
 equate A85@Chevalier_240608 A78-13@Chevalier_240608
 equate Ed2-14@Chevalier_240608 C38-15-3-3@Chevalier_240608
-equate C23-10-25@Chevalier_240608 GPS6MMM@Chevalier_240608
+# equate C23-10-25@Chevalier_240608 GPS6MMM@Chevalier_240608  # remplacé par trav13 (commentaire « bouclage topo trav 13 » et TopoCalc'R), voir plus bas
 equate C8@Chevalier_240608 C23-15@Chevalier_240608
 equate C12@Chevalier_240608 C15-a10@Chevalier_240608
 equate A16@Chevalier_240608 A13-3@Chevalier_240608
@@ -43,6 +43,20 @@ equate A59-4-5@Chevalier_240608 A67-10@Chevalier_240608
 
 # input Puits_neige-maps.th
 
+##### Assemblage du 24/12/2026 #####
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate exta6@Chevalier_240608 A0@Chevalier_240608  # sommet du boc à l'entrée d'Annette [0.3 m avant]
+equate C23-10-25@Chevalier_240608 trav13@Chevalier_240608  # visée interieur vers bâton, bouclage topo trav 13 [2.0 m avant]
+
+# --- Bouclages d'après le commentaire TopoDroid et la position (séances absentes de TopoCalc'R)
+equate C38-44-3@Chevalier_240608 C38-42@Chevalier_240608  # bouclage sur C38-42 [0.1 m avant]
+equate E11-4@Reseau_Des_Excites_220731bis E15-5@Reseau_Des_Excites_220731bis  # bouclage sur 15-5 [0.3 m avant]
+equate E15-5-6@Reseau_Des_Excites_220731bis E14@Reseau_Des_Excites_220731bis  # bouclage sur E14 [0.3 m avant]
+
+# --- À CONFIRMER : enlever le # pour activer
+# equate C38-44-4@Chevalier_240608 C38-22-22@Chevalier_240608  # bouclage sur cairn réseau sup [3.0 m]
+# equate A55-1@Chevalier_240608 A63-6@Chevalier_240608  # vers le bas, bouclage grosse galerie [0.8 m]
 
 endsurvey
 

@@ -8,4 +8,11 @@ input data/A4_250910.th
 equate Aq3-3@A4_250910 Aq3-3@A4_250827
 equate Aq18@A4_250910 Aq18@A4_250827
 equate Aq21@A4_250910 Aq21@A4_250827
+
+##### Assemblage du 24/12/2026 #####
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate Aq5@A4_250827 Aq7-6-3@A4_250827  # somet bloc en plein milieu [0.4 m avant]
+equate Aq7-12@A4_250827 Aq5@A4_250827  # jonction avec Aq5 [0.7 m avant]
+
 endsurvey

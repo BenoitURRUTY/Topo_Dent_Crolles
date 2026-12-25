@@ -3,5 +3,12 @@ encoding  utf-8
 survey Bob_Bouay -title "Bob Bouay"
 
 input data/Bob_Vouay_240926.th
+input data/Bob_Vouay_260829.th
+
+##### Assemblage du 24/12/2026 #####
+
+# --- Raccords entre séances (même station)
+equate V58@Bob_Vouay_260829 V58@Bob_Vouay_240926
+equate V66@Bob_Vouay_260829 V66@Bob_Vouay_240926
 
 endsurvey

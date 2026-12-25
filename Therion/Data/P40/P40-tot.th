@@ -1,7 +1,33 @@
 encoding  utf-8
 
-survey Dent -title "Dent de Crolles"
+survey P40 -title "Gouffre P40"
 
 input data/P40_230823.th
+input data/P40_260824.th
+input data/P40_260826.th
+
+##### Assemblage du 24/12/2026 #####
+
+# --- Raccords entre séances (même station)
+equate Pq58-b9-28@P40_260824 Pq58-b9-28@P40_230823
+equate Pq141@P40_260826 Pq141@P40_230823
+equate Pq39-2-1@P40_260826 Pq39-2-1@P40_230823
+equate Pq58-b9-78@P40_260826 Pq58-b9-78@P40_260824
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate Pq7-1@P40_230823 Pq10-2@P40_230823  # bouclage [0.1 m avant]
+equate Pq13@P40_230823 Pq16-3@P40_230823  # carrefour [0.2 m avant]
+equate Pq30@P40_230823 Pq36a@P40_230823  # trou au sol [0.1 m avant]
+equate Pq37@P40_230823 Pq27-6@P40_230823  # bouclage [0.3 m avant]
+equate Pq39-2-21@P40_260826 Pq58-b9-29@P40_260824  # bouclage sur Pa58-b9-29 [2.5 m avant]
+equate Pq39-2-25@P40_260826 Pq58-b9@P40_230823  # bouclage sur début topo du 24 [1.4 m avant]
+equate Pq89@P40_230823 Pq58-b9-a12@P40_230823  # jonction b9-a12 [0.8 m avant]
+equate Pq94@P40_230823 Pq89-8@P40_230823  # jonction avec le méandre venant juste d'au dessus [0.2 m avant]
+equate Pq184@P40_260826 Pq58-b9-187@P40_260826  # Jonction topo avec le GLAZ. Gi2 [4.0 m avant]
+equate Pq91-7@P40_230823 Pq58-b9-13@P40_230823  # jonction méandre du dessous [1.2 m avant]
+equate Pq58-b9@P40_230823 Pq58-b9-26@P40_230823  # y'a un pilier qqpart [1.3 m avant]
+equate Pq58-b9-5@P40_230823 Pq58-b9-22@P40_230823  # vernis plafond, r6 en dessous. prune a volontairement pas fait d'habil [0.6 m avant]
+equate Pq58-b9-8@P40_230823 Pq58-b9-18a@P40_230823  # vernis départ méandre au pied [0.4 m avant]
+equate Pq17-5@P40_230823 Pq17-11-a7@P40_230823  # marqué, au dessus méandre étroit à fort courant d'air forcé par Loïc [0.2 m avant]
 
 endsurvey

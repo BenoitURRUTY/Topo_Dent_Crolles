@@ -8,7 +8,7 @@ source Reconciliation-tot.th
 # input legendes/entrances_coordinates.th
 
 # Add config file
-# input ../config.thc 
+input ../../../../config.thc 
   
 # 2-LAYOUT   
 
@@ -31,7 +31,7 @@ layout my_layout
 	# copy headerl
 	copy langue-fr
    # Titre  
-   doc-title "Reconciliation"
+   doc-title "Rivière Réconciliation - Plan"
    # Auteur
    doc-author "Benoît Urruty"
   
@@ -151,7 +151,7 @@ layout my_layout
       \edef\nostring{}            % empty string
       \ifx\temp\nostring          % Synthèse if cavename is empty
          % if empty reassign cavename to describe selected maps as a group
-         \cavename={Trou du Reconciliation} 		
+         \cavename={Rivière Réconciliation} 		
       \else % if not empty keep the value set by therion, or assign an override cavename here
       \fi
       \newtoks\club \club={}
@@ -171,7 +171,7 @@ layout my_layout-coupe
 	copy langue-fr
 	  
    # Titre  
-   doc-title "Reconciliation"
+   doc-title "Rivière Réconciliation - Coupe développée"
    # Auteur
    doc-author "Benoit Urruty"
   
@@ -282,7 +282,7 @@ layout my_layout-coupe
 		\edef\nostring{}            % empty string
 		\ifx\temp\nostring          % test if cavename is empty
 			% if empty reassign cavename to describe selected maps as a group
-			\cavename={Puits neige} 		
+			\cavename={Rivière Réconciliation} 		
 		\else % if not empty keep the value set by therion, or assign an override cavename here
 		\fi
 		\newtoks\club \club={}

@@ -1,0 +1,11 @@
+encoding  utf-8
+
+survey puits_caneton -title "puits_caneton"
+#    input Data/Puits_du_Caneton_260523.th
+   input Data/Puits_du_Caneton_260515_biboc.th
+   input Data/Puits_du_Caneton_260515.th
+
+   equate 14@Puits_du_Caneton_260515_biboc 14@Puits_du_Caneton_260515
+
+	
+endsurvey

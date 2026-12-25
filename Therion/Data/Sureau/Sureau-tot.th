@@ -3,4 +3,12 @@ encoding  utf-8
 survey Sureau -title "Sureau"
 
 input data/Sureau_230107.th
+
+##### Assemblage du 24/12/2026 #####
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate tp44@Sureau_230107 tp39-10@Sureau_230107  # bloc marron beau départ à gauche. [0.3 m avant]
+equate tp52@Sureau_230107 tp42-15@Sureau_230107  # bouclage sur 52 [0.8 m avant]
+equate tp39-4-3@Sureau_230107 tp39-6@Sureau_230107  # bouclage sur 39-6 [0.2 m avant]
+
 endsurvey

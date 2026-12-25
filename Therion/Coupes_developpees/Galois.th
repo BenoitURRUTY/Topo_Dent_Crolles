@@ -1,0 +1,53 @@
+encoding utf-8
+# Coupe développée « Galois » reprise de Dent de Crolles 260926.cav. Le sens de chaque visée est déduit du dessin.
+survey Galois -title "Galois"
+  centerline
+    fix Ga0 724167.00 5022383.20 1813.00
+    extend start Ga0
+    units length meter
+    units compass clino degree
+    data normal from to length compass clino
+    extend left
+    Ga0 Ga1 2.180 214.77 -72.95
+    extend right
+    Ga1 Ga2 2.710 243.90 -24.86
+    Ga2 Ga3 2.570 146.62 -63.96
+    Ga3 Ga4 3.050 258.37 -28.80
+    Ga4 Ga5 1.890 121.30 -74.47
+    Ga5 Ga6 3.050 279.47 -2.53
+    Ga6 Ga7 6.090 255.55 -27.04
+    Ga7 Ga8 6.600 203.20 -66.95
+    Ga8 Ga9 9.510 269.08 -12.95
+    Ga9 Ga10 5.520 278.48 -13.00
+    Ga10 Ga11 5.843 352.69 -11.71
+    Ga11 Ga12 2.980 290.88 -18.33
+    Ga12 Ga13 4.709 327.22 -13.83
+    Ga13 Ga14 8.810 300.26 -17.73
+    Ga14 Ga15 2.230 9.62 -25.82
+    Ga15 Ga16 23.570 220.44 -79.43
+    Ga16 Ga17 2.235 209.69 13.30
+    Ga17 Ga18 3.390 110.26 -9.85
+    Ga18 Ga19 7.430 244.49 -6.20
+    Ga19 Ga20 10.460 290.54 -80.87
+    Ga20 Ga21 11.650 318.13 -62.85
+    Ga21 Ga22 4.970 39.41 -6.89
+    Ga22 Ga23 1.840 326.60 0.29
+    Ga23 Ga24 1.070 261.95 -9.15
+    Ga24 Ga25 4.400 333.84 1.80
+    Ga25 Ga26 2.720 253.05 -14.42
+    Ga26 Ga27 2.241 224.60 -7.55
+    Ga27 Ga28 1.080 311.01 10.55
+    Ga28 Ga29 3.348 337.11 10.70
+    Ga29 Ga30 3.170 284.36 -10.97
+    Ga30 Ga31 1.972 237.06 -11.27
+    Ga31 Ga32 1.280 313.16 -7.39
+    Ga32 Ga33 1.640 251.64 -14.07
+  endcenterline
+
+  input Galois.th2
+
+map M-Galois
+  CD-Galois-1
+endmap
+
+endsurvey

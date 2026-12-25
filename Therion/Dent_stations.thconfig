@@ -1,0 +1,4 @@
+encoding utf-8
+# Positions des stations, lues par Scripts/topocalcr2therion.py pour accrocher le dessin
+source Dent-tot.th
+export database -fmt sql -o Outputs/Dent_stations.sql

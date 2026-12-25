@@ -1,0 +1,81 @@
+encoding utf-8
+# Coupe développée « Sureau » reprise de Dent de Crolles 260926.cav. Le sens de chaque visée est déduit du dessin.
+survey Sureau -title "Sureau"
+  centerline
+    fix tp0 723832.90 5021113.50 1787.30
+    extend start tp0
+    units length meter
+    units compass clino degree
+    data normal from to length compass clino
+    extend left
+    tp0 tp1 4.350 333.73 -5.30
+    tp1 tp2 1.830 323.43 -5.50
+    tp2 tp3 5.840 309.53 -27.60
+    tp3 tp4 3.320 322.63 -16.50
+    tp4 tp5 5.250 330.13 10.20
+    tp5 tp6 3.470 260.03 48.10
+    tp6 tp7 4.010 27.13 25.30
+    extend right
+    tp7 tp8 5.840 154.43 27.90
+    extend left
+    tp8 tp9 5.270 259.63 9.20
+    tp9 tp10 4.820 208.13 -20.40
+    tp10 tp11 3.510 347.53 -40.00
+    tp10 tp10-1 5.830 161.83 13.40
+    tp11 tp12 4.390 319.73 -44.00
+    tp10-1 tp10-2 5.030 217.73 -7.10
+    tp12 tp13 2.990 21.43 34.60
+    tp10-2 tp10-3 3.260 156.13 10.50
+    tp13 tp14 6.810 358.03 -8.40
+    tp14 tp15 3.390 0.13 -1.30
+    tp15 tp21-2-6 2.263 249.64 18.67
+    tp15 tp16 9.676 72.95 47.21
+    tp21-2-6 tp21-2-5 3.561 254.60 9.31
+    tp16 tp17 3.911 73.98 28.01
+    tp21-2-5 tp21-2-4 3.126 2.35 -11.70
+    tp17 tp18 6.469 354.73 -7.28
+    tp21-2-4 tp21-2-3 6.157 7.24 -21.86
+    tp18 tp19 6.803 346.39 -13.19
+    tp21-2-3 tp21-2-2 4.116 8.44 62.66
+    tp19 tp20 6.618 345.60 -24.28
+    tp21-2-2 tp21-2-1 2.696 329.93 -2.95
+    extend right
+    tp20 tp21 9.673 327.48 -35.83
+    extend left
+    tp21-2-1 tp21-2 4.345 49.12 -17.00
+    extend right
+    tp21 tp21-1 9.773 197.98 2.57
+    tp21-2 tp21-3 6.440 260.13 -6.20
+    tp21-3 tp21-4bis 2.580 235.43 21.50
+    tp21-3 tp21-4 4.670 233.83 30.00
+    tp21-4 tp21-5 1.230 107.13 22.10
+    extend left
+    tp21-5 tp21-6 5.540 13.23 64.20
+    extend right
+    tp21-6 tp21-7 4.730 161.63 30.50
+    tp21-7 tp21-8 10.810 139.83 8.40
+    tp21-8 tp21-9 9.770 189.43 11.10
+    tp21-9 tp21-10 4.980 192.13 -16.00
+    tp21-10 tp21-11 7.800 166.63 32.30
+    tp21-11 tp21-12 3.910 253.03 46.20
+    tp21-12 tp21-13 6.210 179.23 25.40
+    tp21-13 tp21-14 4.650 177.83 9.80
+    tp21-13 tp21-13-1 3.840 238.63 -5.50
+    tp21-14 tp21-15 6.200 169.23 9.70
+    extend left
+    tp21-13-1 tp21-13-2 1.530 236.63 -48.70
+    tp21-13-2 tp21-13-3 3.270 316.13 -16.60
+    extend right
+    tp21-13-3 tp21-13-4 3.390 107.43 -12.20
+    tp21-13-4 tp21-13-5 5.200 243.43 -41.40
+  endcenterline
+
+  input Sureau.th2
+
+map M-Sureau
+  CD-Sureau-1
+  CD-Sureau-2
+  CD-Sureau-3
+endmap
+
+endsurvey

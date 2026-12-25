@@ -1,0 +1,76 @@
+encoding  utf-8
+
+survey Dent -title "Dent de Crolles"
+
+# Reseau jonctionné
+
+input Data/Glaz/Glaz-tot.th
+input Data/Chevalier-Annette/Chevalier-Annette-tot.th
+input Data/P40/P40-tot.th
+input Data/Guiers_Mort/Guiers-tot.th
+input Data/Therese/Therese-tot.th
+input Data/Pulpite/Pulpite-tot.th
+input Data/Bob_Vouay/Bob_vouay-tot.th
+input Data/Sureau/Sureau-tot.th
+
+equate A104@Chevalier_240608.Chevalier G185@Trou_du_Glaz_241131.Glaz
+equate Eb120@Trou_du_Glaz_241131.Glaz Gma172@Guiers_Mort_240505.Guiers-Mort
+equate S121@Guiers_Mort_240505.Guiers-Mort Me58-11@Trou_du_Glaz_241131.Glaz
+equate S124@Guiers_Mort_240505.Guiers-Mort Me58-8b@Trou_du_Glaz_241131.Glaz
+equate S125@Guiers_Mort_240505.Guiers-Mort Me58-5d@Trou_du_Glaz_241131.Glaz
+equate S130@Guiers_Mort_240505.Guiers-Mort Me60@Trou_du_Glaz_241131.Glaz
+equate C50-a10@Chevalier_240608.Chevalier G149.106@Trou_du_Glaz_241131.Glaz
+equate C48@Chevalier_240608.Chevalier G149.109@Trou_du_Glaz_241131.Glaz
+equate Me48-a15-49@Trou_du_Glaz_241131.Glaz T224@Therese_240826_N.Therese
+equate G89-196@Trou_du_Glaz_241131.Glaz P62-13-12@Pulpite_240920.Pulpite
+equate tp0-15@Sureau_230107.Sureau trav13@Chevalier_240608.Chevalier
+# equate S76-16-57@Guiers_Mort_260413.Guiers-Mort Me48-a10@Trou_du_Glaz_241131.Glaz  # ancien, était marqué « a verifier » : TopoCalc'R donne Me48-a9
+
+#Autres cavités
+
+input Data/Cartusiens/Cartusiens-tot.th
+input Data/8_aout/8-Aout-tot.th
+input Data/A2/A2-tot.th
+input Data/A2_n2/A2-n2-tot.th
+input Data/A4/A4-tot.th
+input Data/Avenue_de_Seyssins/Av-Seyssins-tot.th
+input Data/Belvedere/Belvedere-tot.th
+input Data/Chien_fidele/Chien_fidele-tot.th
+input Data/Commeres/Commeres-tot.th
+input Data/V4_Piton/V4-tot.th
+input Data/Puits_des_2_Mathildes/P2M-tot.th
+input Data/Faille/faille-tot.th
+input Data/Frigo/Frigo-tot.th
+input Data/Galois/Galois-tot.th
+input Data/Horvath-Fontaine_Noire/Horvath-tot.th
+# input Data/Trou_Pas_de_Rocheplane/Trou_Pas_de_Rocheplane.th
+input Data/GSM1/GSM1-tot.th
+# input Data/Nini/Nini-tot.th
+
+##### Assemblage du 24/12/2026 #####
+
+# --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+equate G70.2-100-2@Trou_du_Glaz_241131.Glaz V221@Bob_Vouay_260829.Bob_Bouay  # marqué sur bloc, base du puits de la traversée [7.8 m avant]
+equate Gi2@Trou_du_Glaz_251012.Glaz Pq184@P40_260826.P40  # marqué pointe bas P Balcon au sec. Arrivée corde fjs + Guillemin [3.6 m avant]
+equate Mou12-8@Trou_du_Glaz_260531.Glaz S138@Guiers_Mort_251025.Guiers-Mort  # bouclage sur point topo en face dans le puits [3.0 m avant]
+equate Me48-a9@Trou_du_Glaz_241131.Glaz S76-16-57@Guiers_Mort_260413.Guiers-Mort  # marqué bout stalagmite noire au carrefour [6.0 m avant]
+equate Me48-a34@Trou_du_Glaz_241131.Glaz S76-16-39@Guiers_Mort_260413.Guiers-Mort  # marqué sur arête énorme bloc au carrefour [5.6 m avant]
+equate Me56-2-4@Trou_du_Glaz_250126.Glaz S98-14-20@Guiers_Mort_260523.Guiers-Mort  # marqué vernis au plafond [3.4 m avant]
+equate Me58-11@Trou_du_Glaz_241131.Glaz S119-2-3@Guiers_Mort_240505.Guiers-Mort  # bouclage S121 [0.1 m avant]
+equate S76-16-36-21@Guiers_Mort_260413.Guiers-Mort Ca73@Cartusiens_260825.Cartusiens  # AN début de MC. croix au crayon. [23.0 m avant]
+
+# --- Bouclages d'après le commentaire TopoDroid et la position (séances absentes de TopoCalc'R)
+equate Mou31-4@Trou_du_Glaz_261114.Glaz S137@Guiers_Mort_251025.Guiers-Mort  # bouclage sur point descente à côté d'un spit [1.7 m avant]
+
+# --- À CONFIRMER : enlever le # pour activer
+# Bob Vouay V82 : « marqué sur l'AF, carrefour Chevalier P36 » : pas de station correspondante trouvée
+# equate V82@Bob_Vouay_260829.Bob_Bouay ???@Chevalier_240608.Chevalier
+# Liaison ancienne Pulpite - Glaz (Murphy, puits du Rasoir), 1,1 km, reconstituée depuis TopoCalc'R : enlever le # des 3 lignes
+# input Data/Glaz/data/Murphy/Murphy_reconstruit.th
+# equate G91.3@Trou_du_Glaz_241131.Glaz 10-2@Murphy_reconstruit  # raccord présent dans TopoCalc'R
+# equate P65@Pulpite_240920.Pulpite 15-42@Murphy_reconstruit  # 2,1 m dans TopoCalc'R
+
+# Coupe projetée
+input Coupe_projetee/coupe_90.th
+
+endsurvey

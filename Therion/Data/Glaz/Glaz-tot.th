@@ -22,6 +22,22 @@ survey Glaz -title "Trou du Glaz"
     input data/Trou_du_Glaz_260419.th
     input data/Trou_du_Glaz_260501.th
     input data/Trou_du_Glaz_260503.th
+    # input data/Trou_du_Glaz_260531.th # non utilisé car données en double avec le fichier suivant
+    input data/Trou_du_Glaz_260531.th
+
+    # --- ajouts du 24/12/2026 : une séance par fichier
+    input data/Trou_du_Glaz_250426_B.th
+    input data/Trou_du_Glaz_260614.th
+    input data/Trou_du_Glaz_260627.th
+    input data/Trou_du_Glaz_260714.th
+    input data/Trou_du_Glaz_260822.th
+    input data/Trou_du_Glaz_260905.th
+    input data/Trou_du_Glaz_260913.th
+    input data/Trou_du_Glaz_260926.th
+    input data/Trou_du_Glaz_261003.th
+    input data/Trou_du_Glaz_261011.th
+    input data/Trou_du_Glaz_261018.th
+    input data/Trou_du_Glaz_261114.th
 
 
     equate Me55@Trou_du_Glaz_241131 Me55@Trou_du_Glaz_250126
@@ -31,7 +47,7 @@ survey Glaz -title "Trou du Glaz"
     equate Me52@Trou_du_Glaz_241131 Me52-11@Trou_du_Glaz_241131
     equate Me51@Trou_du_Glaz_241131 Me44-6-7-4@Trou_du_Glaz_241131
     equate Me52-3@Trou_du_Glaz_241131 Me52-7a@Trou_du_Glaz_241131
-    equate Me52-4a@Trou_du_Glaz_241131 Me56-9@Trou_du_Glaz_250126
+    # equate Me52-4a@Trou_du_Glaz_241131 Me56-9@Trou_du_Glaz_250126  # remplacé par Me44-6-9 (TopoCalc'R), voir plus bas
     equate G53-44-1@Trou_du_Glaz_241131 G53-40-12@Trou_du_Glaz_241131
     equate G53-39-sup8@Trou_du_Glaz_241131 G53-38@Trou_du_Glaz_241131
     equate G34.6.10@Trou_du_Glaz_241131 G53-81@Trou_du_Glaz_241131
@@ -159,13 +175,15 @@ survey Glaz -title "Trou du Glaz"
 
     equate G34.27-16@Trou_du_Glaz_241131 G34.27-16@Trou_du_Glaz_251012
 
-    equate G70.2@Trou_du_Glaz_241131 20-80@Amalgame
+    # equate G70.2@Trou_du_Glaz_241131 20-80@Amalgame  # ancien : décalé d'une visée (4,4 m)
+    equate G70.2@Trou_du_Glaz_241131 20-81@Amalgame  # corrigé 24/12/2026 : chaîne du P36 = 20-81 dans TopoCalc'R
 
     equate Ma0@Puits_des_2_Mathildes_231008.P2M 23-47@Amalgame
 
     equate Gi103@Trou_du_Glaz_251022 Gi103@Trou_du_Glaz_251012
 
-    equate G70.33.53.18@Trou_du_Glaz_241131 Re1@Reconciliation_251103.Reconciliation
+    # equate G70.33.53.18@Trou_du_Glaz_241131 Re1@Reconciliation_251103.Reconciliation  # ancien : décalait la rivière de 6,3 m (Re1 est la station suivante)
+    equate G70.33.53.18@Trou_du_Glaz_241131 G70.33.53.18@Reconciliation_251103.Reconciliation  # corrigé 24/12/2026 : même station
 
     equate Gi127@Trou_du_Glaz_251111 Gi127@Trou_du_Glaz_251022
     equate Gi132@Trou_du_Glaz_251111 Gi132@Trou_du_Glaz_251022
@@ -193,7 +211,14 @@ survey Glaz -title "Trou du Glaz"
     equate  MeA6-29-5@Trou_du_Glaz_260503  MeA6-26@Trou_du_Glaz_251004
     equate MeA6-31@Trou_du_Glaz_260503 MeA6-31@Trou_du_Glaz_251004
     equate MeA6-30-1-5@Trou_du_Glaz_260503 MeA6-30@Trou_du_Glaz_251004
- 
+
+    equate Me48-a26-16@Trou_du_Glaz_260531 Me48-a26-16@Trou_du_Glaz_260501
+    equate Me32.10@Trou_du_Glaz_260531 Me32.10@Trou_du_Glaz_241131
+    equate Me32.11@Trou_du_Glaz_260531 Me32.11@Trou_du_Glaz_241131
+    equate Me32.29-10-2@Trou_du_Glaz_260531 Me32.29-10-2@Trou_du_Glaz_260419
+    equate Me32.29-10@Trou_du_Glaz_260531 Me32.29-10@Trou_du_Glaz_260419
+    equate  Me32.29-8@Trou_du_Glaz_260531 Me32.29-8@Trou_du_Glaz_260419
+    # equate Mou12-6-1@Trou_du_Glaz_260531 Mou12-6-1@Trou_du_Glaz_241131  # désactivé : Mou12-6-1 n'existe pas dans 241131
 ##########################################################################################
 ## Pour importer les différents fichiers de dessins en plan
   ## Et Pour assembler plusieurs scraps entre eux, il faut utiliser la commande
@@ -204,6 +229,106 @@ survey Glaz -title "Trou du Glaz"
 
 # input Puits_neige-maps.th
 
+    ##### Assemblage du 24/12/2026 #####
+
+    # --- Raccords entre séances (même station)
+    equate G87.127.a14@Trou_du_Glaz_250426_B G87.127.a14@Trou_du_Glaz_241131
+    equate G87.129@Trou_du_Glaz_250426_B G87.129@Trou_du_Glaz_241131
+    equate G87.36.8@Trou_du_Glaz_250426_B G87.36.8@Trou_du_Glaz_241131
+    equate G70.65@Trou_du_Glaz_260614 G70.65@Trou_du_Glaz_241131
+    equate Eb16@Trou_du_Glaz_260627 Eb16@Trou_du_Glaz_241131
+    equate Eb37@Trou_du_Glaz_260627 Eb37@Trou_du_Glaz_241131
+    equate Eb4@Trou_du_Glaz_260627 Eb4@Trou_du_Glaz_241131
+    equate G70.85.26@Trou_du_Glaz_260627 G70.85.26@Trou_du_Glaz_241131
+    equate MeA6-26@Trou_du_Glaz_260627 MeA6-26@Trou_du_Glaz_251004
+    equate MeA6-34@Trou_du_Glaz_260627 MeA6-34@Trou_du_Glaz_251004
+    equate MeA6-5-16@Trou_du_Glaz_260627 MeA6-5-16@Trou_du_Glaz_241131
+    equate G177.1@Trou_du_Glaz_260714 G177.1@Trou_du_Glaz_241131
+    equate Gi127-1@Trou_du_Glaz_260822 Gi127-1@Trou_du_Glaz_251111
+    equate Gi139@Trou_du_Glaz_260822 Gi139@Trou_du_Glaz_251022
+    equate Me48-a31-5@Trou_du_Glaz_260905 Me48-a31-5@Trou_du_Glaz_260501
+    equate Eb28-1-5@Trou_du_Glaz_260913 Eb28-1-5@Trou_du_Glaz_241131
+    equate Eb28-1-6@Trou_du_Glaz_260913 Eb28-1-6@Trou_du_Glaz_241131
+    equate Eb28-12-2@Trou_du_Glaz_260913 Eb28-12-2@Trou_du_Glaz_241131
+    equate Eb28-17@Trou_du_Glaz_260913 Eb28-17@Trou_du_Glaz_241131
+    equate Eb51-a14@Trou_du_Glaz_260913 Eb51-a14@Trou_du_Glaz_250713
+    equate Eb51-a15@Trou_du_Glaz_260913 Eb51-a15@Trou_du_Glaz_250713
+    equate Eb28-23@Trou_du_Glaz_260926 Eb28-23@Trou_du_Glaz_260913
+    equate R2-10-28@Trou_du_Glaz_261003 R2-10-28@Trou_du_Glaz_260501
+    equate G34.135-76-2a@Trou_du_Glaz_261011 G34.135-76-2a@Trou_du_Glaz_241131
+    equate G34.135-76-3@Trou_du_Glaz_261011 G34.135-76-3@Trou_du_Glaz_241131
+    equate Me5-1@Trou_du_Glaz_261011 Me5-1@Trou_du_Glaz_260503
+    equate Me5-4@Trou_du_Glaz_261011 Me5-4@Trou_du_Glaz_260503
+    equate Gi139-10-14@Trou_du_Glaz_261018 Gi139-10-14@Trou_du_Glaz_260822
+    equate Gi139-29@Trou_du_Glaz_261018 Gi139-29@Trou_du_Glaz_260822
+    equate Gi139-29-3@Trou_du_Glaz_261018 Gi139-29-3@Trou_du_Glaz_260822
+    equate Gi139-39@Trou_du_Glaz_261018 Gi139-39@Trou_du_Glaz_260822
+    equate Gi139-39-2@Trou_du_Glaz_261018 Gi139-39-2@Trou_du_Glaz_260822
+    equate Mou22@Trou_du_Glaz_261114 Mou22@Trou_du_Glaz_260531
+
+    # --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
+    equate G34.30@Trou_du_Glaz_241131 G65-18@Trou_du_Glaz_241131  # arrête sous le gros scotchlight, beau plancher de calcite. [0.1 m avant]
+    equate G65-13@Trou_du_Glaz_241131 Gi22-8@Trou_du_Glaz_251012  # scotchlight pieds du puits du Mat [0.9 m avant]
+    equate G84.29-66@Trou_du_Glaz_241131 G87.36.8-7@Trou_du_Glaz_250426_B  # bas du puits Vincent. vernis cailloux pointu [1.1 m avant]
+    equate G84.79-1-a9@Trou_du_Glaz_241131 G84.70.1@Trou_du_Glaz_241131  # bouclage topo [0.3 m avant]
+    equate G87.135@Trou_du_Glaz_241131 G87.129-12@Trou_du_Glaz_250426_B  # marqué en face de la main courante [0.2 m avant]
+    equate G70.33.62@Trou_du_Glaz_241131 20-0@Amalgame  # base du puits de l'amalgame paroie gauche [12.2 m avant]
+    equate G70.67@Trou_du_Glaz_241131 G70.65-2-6@Trou_du_Glaz_260614  # Panneau Guiers à l'arrivée dans la galerie des champignons. Rose + cra [0.8 m avant]
+    equate G70.65-5-a3@Trou_du_Glaz_260614 G70.65-14-5@Trou_du_Glaz_260614  # bouclage sur point topo, sans faire la traversée expo [0.8 m avant]
+    equate G70.65-16@Trou_du_Glaz_260614 G70.65-19-a7@Trou_du_Glaz_260614  # bouclage [0.3 m avant]
+    equate G70.85.26@Trou_du_Glaz_241131 MeA6-39@Trou_du_Glaz_251004  # spit du haut du faciès souriant [5.4 m avant]
+    equate Gi43@Trou_du_Glaz_251012 Gi54-9@Trou_du_Glaz_251012  # bifurcation [0.2 m avant]
+    equate Gi67-3@Trou_du_Glaz_251012 Gi69@Trou_du_Glaz_251012  # marqué à gauche [0.1 m avant]
+    equate Gi139-6@Trou_du_Glaz_260822 Gi139-10-19@Trou_du_Glaz_260822  # marqué paroi de gauche [0.1 m avant]
+    equate Gi139-39-3@Trou_du_Glaz_260822 Gi139-29-3-3@Trou_du_Glaz_260822  # marqué à droite haut du puits [0.2 m avant]
+    equate MeA6-22-1@Trou_du_Glaz_251004 MeA6-26-5@Trou_du_Glaz_260627  # marqué en haut à gauche , galerie parallèle en hauteur [0.3 m avant]
+    equate MeA6-33@Trou_du_Glaz_251004 Me19-8@Trou_du_Glaz_260503  # broche 3/9 départ au dessus et au fond [5.8 m avant]
+    equate MeA6-26-2@Trou_du_Glaz_260627 MeA6-26-2-7@Trou_du_Glaz_260627  # sommet stalactite cassé, carrefour [0.2 m avant]
+    equate Me23@Trou_du_Glaz_241131 Me48-18-12@Trou_du_Glaz_260503  # cailloux pointu en plein milieu [1.9 m avant]
+    equate Me3-1-13@Trou_du_Glaz_250726 Eb37-a15@Trou_du_Glaz_260627  # marqué bas du puits au dessus du suivant. [1.7 m avant]
+    equate Me32.31@Trou_du_Glaz_241131 Me32.35-a6@Trou_du_Glaz_241131  # bouclage [0.1 m avant]
+    equate Me32.35-14-7@Trou_du_Glaz_241131 Me32.43-2@Trou_du_Glaz_241131  # bouclage [0.6 m avant]
+    equate Me32.40-1@Trou_du_Glaz_241131 Me32.43-5@Trou_du_Glaz_241131  # bouclage avec 43-5 [0.1 m avant]
+    equate Ba38@Trou_du_Glaz_241131 Ba42-4-6-2@Trou_du_Glaz_250815  # marqué rive gauche au vernis, départ au plafond [0.1 m avant]
+    equate Me32.29-8-3@Trou_du_Glaz_260531 Me32.29-8-2-2a@Trou_du_Glaz_260531  # marqué stalagtite [0.1 m avant]
+    equate Me32.29-8-2-7@Trou_du_Glaz_260531 Me32.29-8-2-10a@Trou_du_Glaz_260531  # bouclage [0.1 m avant]
+    equate Me32.29-8-2-14@Trou_du_Glaz_260531 Mou2@Trou_du_Glaz_260531  # bouclage [0.1 m avant]
+    equate Mou9@Trou_du_Glaz_260531 Mou12-1-4@Trou_du_Glaz_260531  # marqué stalagmite, à voir à gauche, beaucoup de colonnes [0.1 m avant]
+    equate Mou20@Trou_du_Glaz_260531 Mou22-2-5@Trou_du_Glaz_260531  # marqué stalagmite, départ à droite [0.2 m avant]
+    equate Mou22-4@Trou_du_Glaz_260531 Mou22-7-1-2-4@Trou_du_Glaz_260531  # marqué à côté de 118, départ à droite à voir [0.1 m avant]
+    equate Mou22-17@Trou_du_Glaz_260531 Me38-a29@Trou_du_Glaz_241131  # bouclage [0.7 m avant]
+    equate Mou22-7-1-2a@Trou_du_Glaz_260531 Mou22-2-2@Trou_du_Glaz_260531  # bouclage [0.1 m avant]
+    equate Me44-6-4-3a@Trou_du_Glaz_241131 Me44-6-5@Trou_du_Glaz_241131  # bouclage [0.7 m avant]
+    equate Me44-6-9@Trou_du_Glaz_241131 Me52-4a@Trou_du_Glaz_241131  # marqué au plafond bord puits actif, c'est par là qu'il faut grimper [1.2 m avant]
+    equate Me56-21-1@Trou_du_Glaz_251116 Me56-25-2@Trou_du_Glaz_251116  # bouclage [0.2 m avant]
+    equate G34.217@Trou_du_Glaz_241131 Eb28-91@Trou_du_Glaz_260926  # marqué à droite entrée étroiture. au dessus puits remontant de 37m [4.4 m avant]
+    equate G34.228@Trou_du_Glaz_241131 Eb4-9@Trou_du_Glaz_260627  # puits descendant dans la faille, idem en haut [0.5 m avant]
+    equate Eb32@Trou_du_Glaz_241131 Eb37-11@Trou_du_Glaz_260627  # marqué, bouclage [0.3 m avant]
+    equate Eb44@Trou_du_Glaz_241131 Eb37-a2-11@Trou_du_Glaz_260627  # marqué rose à gauche, à droite puits remontant [0.3 m avant]
+    equate Eb28-51-a4@Trou_du_Glaz_260926 Eb28-52@Trou_du_Glaz_260926  # jonction topo [0.1 m avant]
+    equate Eb28-1-36@Trou_du_Glaz_260913 Eb51-a14@Trou_du_Glaz_250713  # jonction point topo [1.5 m avant]
+
+    # --- Bouclages d'après le commentaire TopoDroid et la position (séances absentes de TopoCalc'R)
+    equate G34.135-76-9@Trou_du_Glaz_261011 G34.135-76@Trou_du_Glaz_241131  # bouclage [0.2 m avant]
+    equate Gi139-10-14-3-2@Trou_du_Glaz_261018 Gi139-29@Trou_du_Glaz_261018  # jonction topo Alain (point 5 du lever Manifestants) [0.4 m avant]
+    equate Gi139-29-7@Trou_du_Glaz_261018 Gi139-29-a5@Trou_du_Glaz_261018  # jonction pt 19 autre mini méandre (19 = Gi139-29-a5) [0.2 m avant]
+    equate Gi139-29-a21@Trou_du_Glaz_261018 Gi139-48@Trou_du_Glaz_261018  # jonction tête de puits à côté [0.5 m avant]
+    equate Gi139-29-a22@Trou_du_Glaz_261018 Gi139-49@Trou_du_Glaz_261018  # jonction AF Alain [0.6 m avant]
+    equate Gi139-39-6@Trou_du_Glaz_261018 Gi139-38@Trou_du_Glaz_260822  # bouclage [0.2 m avant]
+    equate Gi139-56a@Trou_du_Glaz_261018 Gi139-53@Trou_du_Glaz_261018  # bouclage sur T de Triton [0.1 m avant]
+    equate Mou29-2@Trou_du_Glaz_261114 Mou26@Trou_du_Glaz_261114  # bouclage [0.3 m avant]
+    equate Mou31-3@Trou_du_Glaz_261114 Mou12-7@Trou_du_Glaz_260531  # bouclage galerie [1.6 m avant]
+    equate Mou29-a3@Trou_du_Glaz_261114 Mou12-7@Trou_du_Glaz_260531  # bouclage sur le point dans la galerie d'en face [1.4 m avant]
+    equate Mou49-9@Trou_du_Glaz_261114 Mou42@Trou_du_Glaz_261114  # bouclage [0.8 m avant]
+    equate Mou67-4a@Trou_du_Glaz_261114 Mou65@Trou_du_Glaz_261114  # bouclage [0.3 m avant]
+
+    # --- À CONFIRMER : enlever le # pour activer
+    # equate Gi139-58@Trou_du_Glaz_261018 G87.135@Trou_du_Glaz_241131  # bouclage point haut du puits Chevalier : G87.135 ou G87.136 ? [2.7 m]
+    # equate G121-b1@Trou_du_Glaz_241131 G116-3@Trou_du_Glaz_241131  # rejoint l'étroiture de G116-3 [1.8 m]
+    # equate G84.70.3@Trou_du_Glaz_241131 G84.73@Trou_du_Glaz_241131  # arrive en balcon sur un P5, bouclage [3.6 m]
+    # equate Gi139-10-6-1@Trou_du_Glaz_260822 Gi139-10-2@Trou_du_Glaz_260822  # bouclage vers haut du méandre [3.2 m]
+    # Me3-1-15a : TopoCalc'R boucle sur Eb28-1-5-18 par une visée fictive, non repris
+    # equate Ema38@Elle_mattendait G87.139-2@Trou_du_Glaz_241131  # « arrivée au puits Chevalier », 0,7 m dans TopoCalc'R ; si activé, mettre en commentaire le fix Ema38 de Elle_mattendait.th
 
 endsurvey
 
