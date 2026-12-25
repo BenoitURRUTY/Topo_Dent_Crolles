@@ -9,8 +9,9 @@ Deux usages :
      python topocalcr2therion.py "Dent de Crolles 260926.cav" -o sortie
 
 2) Dessin seul, accroché aux stations d'un projet Therion existant :
-     python topocalcr2therion.py "Dent de Crolles 260926.cav" -o Dessin_TopoCalcR ^
-            --projet Dent-tot.th --sql Outputs/Dent.sql
+     python topocalcr2therion.py "Dent de Crolles 260926.cav" -o SORTIE/plan ^
+            --projet Dent-tot.th --sql Outputs/Dent.sql --dessin-seul
+     python Scripts/ranger_dessin.py --plan SORTIE/plan      (range le dessin dans les cavités)
    (le .sql est celui que produit « export database -fmt sql » dans le thconfig)
 
 Le format .cav n'est pas documenté : il a été déduit de fichiers TopoCalc'R 3.06
@@ -1380,6 +1381,7 @@ def main():
     ap.add_argument("--nom", action="append", default=[], metavar="ANCIEN=NOUVEAU", help="renommer les fichiers d'une cavité (répétable), ex. --nom Glaz_2=Amalgame")
     ap.add_argument("--avec", action="append", default=[], metavar="FICHIER.th=MAP", help="ajouter un autre dessin au projet, ex. --avec Dessin_TopoDroid/dessin.th=M-TopoDroid")
     ap.add_argument("--cavite", action="append", help="ne convertir que cette cavité (répétable)")
+    ap.add_argument("--dessin-seul", action="store_true", help="ne pas créer de copie du .th principal : ranger_dessin.py range ensuite le dessin dans le projet")
     ap.add_argument("--info", action="store_true", help="lire le .cav et afficher son contenu, sans rien écrire")
     a = ap.parse_args()
     if bool(a.projet) != bool(a.sql):
@@ -1468,7 +1470,8 @@ def main():
             t += carte("M-" + i, S)
         t += ["# Tout le réseau, de haut en bas. Chaque « break » passe à la couche située dessous."] + carte("M-TopoCalcR", scr_tous)
         out.ecrire("dessin.th", "\n".join(t))
-        fichier_projet(a, out)
+        if not a.dessin_seul:
+            fichier_projet(a, out)
     else:
         nom = ident(os.path.splitext(cav.nom)[0])
         dedans = {q: c for c in cav.cav for v in c["vis"] for q in (v["f"], v["t"])}

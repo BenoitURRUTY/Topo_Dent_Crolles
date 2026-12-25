@@ -155,4 +155,9 @@ equate Gm153-14-a3@Guiers_Mort_240505 Gm153-12@Guiers_Mort_240505  # bouclage [0
 # --- À CONFIRMER : enlever le # pour activer
 # S84-4-70 : TopoCalc'R force un bouclage approximatif avec une station fictive Gm105-30 (visée non mesurée), non repris
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Guiers-Mort-plan.th2
+input data/Guiers_261121-plan.th2
+input Guiers-Mort-maps.th
+
 endsurvey

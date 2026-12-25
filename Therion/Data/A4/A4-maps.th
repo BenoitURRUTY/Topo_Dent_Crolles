@@ -1,0 +1,18 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-A4-plan-tot -title "A4"
+  SP-A4-1
+  SP-A4-2
+  SP-A4-3
+  SP-A4-4
+  SP-A4-6
+  break
+  SP-A4-5
+  SP-A4-7
+  SP-A4-8
+endmap

@@ -15,4 +15,8 @@ equate Aq21@A4_250910 Aq21@A4_250827
 equate Aq5@A4_250827 Aq7-6-3@A4_250827  # somet bloc en plein milieu [0.4 m avant]
 equate Aq7-12@A4_250827 Aq5@A4_250827  # jonction avec Aq5 [0.7 m avant]
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/A4-plan.th2
+input A4-maps.th
+
 endsurvey

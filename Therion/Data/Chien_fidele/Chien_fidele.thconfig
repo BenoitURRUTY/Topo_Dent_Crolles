@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Chien_fidele-coupe.
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Chien_fidele-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Chien_fidele-plan-tot@Chien_fidele
+select MP-Chien_fidele-plan-tot@Chien_fidele
 # select MC-Chien_fidele-coupe-tot@Chien_fidele
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Chien_fidele-coupe.pdf 

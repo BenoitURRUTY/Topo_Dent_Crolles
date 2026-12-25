@@ -1,0 +1,20 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-8-Aout-plan-tot -title "8 aout"
+  SP-8-Aout-1
+  SP-8-Aout-2
+  SP-8-Aout-3
+  SP-8-Aout-4
+  SP-8-Aout-5
+  SP-8-Aout-6
+  SP-8-Aout-7
+  SP-8-Aout-8
+  SP-8-Aout-9
+  SP-8-Aout-10
+  SP-8-Aout-11
+endmap

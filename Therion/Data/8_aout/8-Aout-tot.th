@@ -3,4 +3,9 @@ encoding  utf-8
 survey 8_aout -title "8_aout"
 
 input data/8_aout_fond_240831.th
+
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/8-Aout-plan.th2
+input 8-Aout-maps.th
+
 endsurvey

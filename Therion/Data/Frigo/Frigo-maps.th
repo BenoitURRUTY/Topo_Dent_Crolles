@@ -1,0 +1,19 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-Frigo-plan-tot -title "Frigo"
+  SP-Frigo-1
+  break
+  SP-Frigo-2
+  SP-Frigo-3
+endmap
+
+map MC-Frigo-coupe-tot -title "Frigo"
+  SC-Frigo-1
+  break
+  SC-Frigo-2
+endmap

@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/A2-n2-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/A2-n2-coupe-elevation.xvi 
 
 # Select maps
-# select MP-A2-n2-plan-tot@A2-n2
+select MP-A2-n2-plan-tot@A2-n2
 # select MC-A2-n2-coupe-tot@A2-n2
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/A2-n2-coupe.pdf 

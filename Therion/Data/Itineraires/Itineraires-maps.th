@@ -1,0 +1,145 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+map MC-Glaz-Chevalier-coupe-tot -title "Glaz - Chevalier"
+  SC-Glaz-Chevalier-1@Glaz-Chevalier
+  break
+  SC-Glaz-Chevalier-2@Glaz-Chevalier
+  break
+  SC-Glaz-Chevalier-3@Glaz-Chevalier
+  break
+  SC-Glaz-Chevalier-4@Glaz-Chevalier
+  break
+  SC-Glaz-Chevalier-5@Glaz-Chevalier
+  break
+  SC-Glaz-Chevalier-6@Glaz-Chevalier
+  break
+  SC-Glaz-Chevalier-7@Glaz-Chevalier
+  break
+  SC-Glaz-Chevalier-8@Glaz-Chevalier
+endmap
+
+map MC-Glaz-Guiers_Mort-coupe-tot -title "Glaz - Guiers Mort"
+  SC-Glaz-Guiers_Mort-1@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-2@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-3@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-4@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-5@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-6@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-7@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-8@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-9@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-10@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-11@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-12@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-13@Glaz-Guiers_Mort
+  break
+  SC-Glaz-Guiers_Mort-14@Glaz-Guiers_Mort
+endmap
+
+map MC-P40-Glaz-coupe-tot -title "P40 - Glaz"
+  SC-P40-Glaz-1@P40-Glaz
+  break
+  SC-P40-Glaz-2@P40-Glaz
+  break
+  SC-P40-Glaz-3@P40-Glaz
+  break
+  SC-P40-Glaz-4@P40-Glaz
+  break
+  SC-P40-Glaz-5@P40-Glaz
+  break
+  SC-P40-Glaz-6@P40-Glaz
+  break
+  SC-P40-Glaz-7@P40-Glaz
+endmap
+
+map MC-Therese-Guiers_Mort-coupe-tot -title "Therese - Guiers Mort"
+  SC-Therese-Guiers_Mort-1@Therese-Guiers_Mort
+  SC-Therese-Guiers_Mort-2@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-3@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-4@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-5@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-6@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-7@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-8@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-9@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-10@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-11@Therese-Guiers_Mort
+  break
+  SC-Therese-Guiers_Mort-12@Therese-Guiers_Mort
+endmap
+
+map MC-Pulpite-Glaz-coupe-tot -title "Pulpite - Glaz"
+  SC-Pulpite-Glaz-1@Pulpite-Glaz
+  SC-Pulpite-Glaz-2@Pulpite-Glaz
+  SC-Pulpite-Glaz-3@Pulpite-Glaz
+  SC-Pulpite-Glaz-4@Pulpite-Glaz
+  SC-Pulpite-Glaz-6@Pulpite-Glaz
+  SC-Pulpite-Glaz-7@Pulpite-Glaz
+  SC-Pulpite-Glaz-8@Pulpite-Glaz
+  SC-Pulpite-Glaz-9@Pulpite-Glaz
+  SC-Pulpite-Glaz-10@Pulpite-Glaz
+  SC-Pulpite-Glaz-12@Pulpite-Glaz
+  SC-Pulpite-Glaz-13@Pulpite-Glaz
+  SC-Pulpite-Glaz-14@Pulpite-Glaz
+  SC-Pulpite-Glaz-17@Pulpite-Glaz
+  SC-Pulpite-Glaz-18@Pulpite-Glaz
+  SC-Pulpite-Glaz-19@Pulpite-Glaz
+  SC-Pulpite-Glaz-20@Pulpite-Glaz
+  SC-Pulpite-Glaz-21@Pulpite-Glaz
+  SC-Pulpite-Glaz-23@Pulpite-Glaz
+  SC-Pulpite-Glaz-24@Pulpite-Glaz
+  SC-Pulpite-Glaz-25@Pulpite-Glaz
+  SC-Pulpite-Glaz-26@Pulpite-Glaz
+  SC-Pulpite-Glaz-27@Pulpite-Glaz
+  SC-Pulpite-Glaz-28@Pulpite-Glaz
+  SC-Pulpite-Glaz-29@Pulpite-Glaz
+  SC-Pulpite-Glaz-31@Pulpite-Glaz
+  SC-Pulpite-Glaz-32@Pulpite-Glaz
+  SC-Pulpite-Glaz-33@Pulpite-Glaz
+  SC-Pulpite-Glaz-34@Pulpite-Glaz
+  SC-Pulpite-Glaz-35@Pulpite-Glaz
+  SC-Pulpite-Glaz-36@Pulpite-Glaz
+  SC-Pulpite-Glaz-37@Pulpite-Glaz
+  SC-Pulpite-Glaz-38@Pulpite-Glaz
+  SC-Pulpite-Glaz-40@Pulpite-Glaz
+  SC-Pulpite-Glaz-41@Pulpite-Glaz
+  SC-Pulpite-Glaz-42@Pulpite-Glaz
+  SC-Pulpite-Glaz-43@Pulpite-Glaz
+  SC-Pulpite-Glaz-46@Pulpite-Glaz
+  break
+  SC-Pulpite-Glaz-5@Pulpite-Glaz
+  SC-Pulpite-Glaz-11@Pulpite-Glaz
+  SC-Pulpite-Glaz-15@Pulpite-Glaz
+  SC-Pulpite-Glaz-22@Pulpite-Glaz
+  SC-Pulpite-Glaz-30@Pulpite-Glaz
+  SC-Pulpite-Glaz-39@Pulpite-Glaz
+  SC-Pulpite-Glaz-44@Pulpite-Glaz
+  SC-Pulpite-Glaz-45@Pulpite-Glaz
+  break
+  SC-Pulpite-Glaz-16@Pulpite-Glaz
+endmap

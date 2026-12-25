@@ -1,13 +1,42 @@
 encoding  utf-8
 
-map MP-Aura-plan-tot -title "Aura"
-    SP-aura-1
-    break
-    SP-aura-2
-    break
-    SP-aura-3
-endmap
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
 
-map MC-Aura-coupe-tot -title "Aura"
-    SC-aura-1
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-Cartusiens-plan-tot -title "Cartusiens"
+  SP-Cartusiens-1
+  SP-Cartusiens-2
+  SP-Cartusiens-3
+  SP-Cartusiens-4
+  SP-Cartusiens-9
+  SP-Cartusiens-10
+  SP-Cartusiens-14
+  SP-Cartusiens-15
+  SP-Cartusiens-19
+  break
+  SP-Cartusiens-5
+  SP-Cartusiens-16
+  SP-Cartusiens-20
+  SP-Cartusiens-22
+  break
+  SP-Cartusiens-6
+  SP-Cartusiens-17
+  SP-Cartusiens-23
+  break
+  SP-Cartusiens-7
+  SP-Cartusiens-18
+  SP-Cartusiens-24
+  break
+  SP-Cartusiens-8
+  SP-Cartusiens-21
+  SP-Cartusiens-25
+  SP-Cartusiens-26
+  break
+  SP-Cartusiens-11
+  break
+  SP-Cartusiens-12
+  break
+  SP-Cartusiens-13
 endmap

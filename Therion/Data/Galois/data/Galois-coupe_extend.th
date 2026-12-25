@@ -1,0 +1,44 @@
+encoding utf-8
+# Sens des visées de la coupe développée dessinée dans TopoCalc'R (Dent de Crolles 260926.cav), déduit du dessin.
+# Cavité : Galois
+centerline
+  extend start Ga0@Galois_230902
+  extend left Ga0@Galois_230902 Ga1@Galois_230902
+  extend right Ga1@Galois_230902 Ga2@Galois_230902
+  extend right Ga2@Galois_230902 Ga3@Galois_230902
+  extend right Ga3@Galois_230902 Ga4@Galois_230902
+  extend right Ga4@Galois_230902 Ga5@Galois_230902
+  extend right Ga5@Galois_230902 Ga6@Galois_230902
+  extend right Ga6@Galois_230902 Ga7@Galois_230902
+  extend right Ga7@Galois_230902 Ga8@Galois_230902
+  extend right Ga8@Galois_230902 Ga9@Galois_230902
+  extend right Ga9@Galois_230902 Ga10@Galois_230902
+  extend right Ga10@Galois_230902 Ga11@Galois_230902
+  extend right Ga11@Galois_230902 Ga12@Galois_230902
+  extend right Ga12@Galois_230902 Ga13@Galois_230902
+  extend right Ga13@Galois_230902 Ga14@Galois_230902
+  extend right Ga14@Galois_230902 Ga15@Galois_230902
+  extend right Ga15@Galois_230902 Ga16@Galois_230902
+  extend right Ga16@Galois_230902 Ga17@Galois_230902
+  extend right Ga17@Galois_230902 Ga18@Galois_230902
+  extend right Ga18@Galois_230902 Ga19@Galois_230902
+  extend right Ga19@Galois_230902 Ga20@Galois_230902
+  extend right Ga20@Galois_230902 Ga21@Galois_230902
+  extend right Ga21@Galois_230902 Ga22@Galois_230902
+  extend right Ga22@Galois_230902 Ga23@Galois_230902
+  extend right Ga23@Galois_230902 Ga24@Galois_230902
+  extend right Ga24@Galois_230902 Ga25@Galois_230902
+  extend right Ga25@Galois_230902 Ga26@Galois_230902
+  extend right Ga26@Galois_230902 Ga27@Galois_230902
+  extend right Ga27@Galois_230902 Ga28@Galois_230902
+  extend right Ga28@Galois_230902 Ga29@Galois_230902
+  extend right Ga29@Galois_230902 Ga30@Galois_230902
+  extend right Ga30@Galois_230902 Ga31@Galois_230902
+  extend right Ga31@Galois_230902 Ga32@Galois_230902
+  extend right Ga32@Galois_230902 Ga33@Galois_230902
+  # visées hors de la coupe et bouclages : la développée ne doit pas y passer
+  extend ignore Ga0@Galois_230902 Gaext1@Galois_230902
+  extend ignore Gaext1@Galois_230902 Ga0@Galois_230902
+  extend ignore Ga33@Galois_230902 Ga34@Galois_230902
+  extend ignore Ga34@Galois_230902 Ga33@Galois_230902
+endcenterline

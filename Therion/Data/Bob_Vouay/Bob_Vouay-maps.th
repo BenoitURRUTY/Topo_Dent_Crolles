@@ -1,0 +1,28 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-Bob_Vouay-plan-tot -title "Bob Bouay"
+  SP-Bob_Vouay-1
+  SP-Bob_Vouay-5
+  SP-Bob_Vouay-6
+  SP-Bob_Vouay-7
+  SP-Bob_Vouay-8
+  SP-Bob_Vouay-9
+  SP-Bob_Vouay-10
+  SP-Bob_Vouay-11
+  SP-Bob_Vouay-14
+  SP-Bob_Vouay-15
+  SP-Bob_Vouay-16
+  break
+  SP-Bob_Vouay-2
+  SP-Bob_Vouay-12
+  break
+  SP-Bob_Vouay-3
+  SP-Bob_Vouay-13
+  break
+  SP-Bob_Vouay-4
+endmap

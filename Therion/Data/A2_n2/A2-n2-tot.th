@@ -3,4 +3,9 @@ encoding  utf-8
 survey A2-n2 -title "A2 n2"
 
 input data/A2_n2_250910.th
+
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/A2-n2-plan.th2
+input A2-n2-maps.th
+
 endsurvey

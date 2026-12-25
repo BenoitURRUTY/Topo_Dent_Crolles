@@ -9,4 +9,8 @@ input data/A2_250910.th
 # --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
 equate Ad1-13-2@A2_250910 Ad1-7@A2_250910  # bouclage [0.4 m avant]
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/A2-plan.th2
+input A2-maps.th
+
 endsurvey

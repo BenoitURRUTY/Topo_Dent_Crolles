@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/P40-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/P40-coupe-elevation.xvi 
 
 # Select maps
-# select MP-P40-plan-tot@P40
+select MP-P40-plan-tot@P40
 # select MC-P40-coupe-tot@P40
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/P40-coupe.pdf 

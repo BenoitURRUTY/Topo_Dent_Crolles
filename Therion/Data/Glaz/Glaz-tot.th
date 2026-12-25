@@ -330,5 +330,15 @@ survey Glaz -title "Trou du Glaz"
     # Me3-1-15a : TopoCalc'R boucle sur Eb28-1-5-18 par une visée fictive, non repris
     # equate Ema38@Elle_mattendait G87.139-2@Trou_du_Glaz_241131  # « arrivée au puits Chevalier », 0,7 m dans TopoCalc'R ; si activé, mettre en commentaire le fix Ema38 de Elle_mattendait.th
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Glaz-plan.th2
+input data/Amalgame-plan.th2
+input data/Elle_mattendait-plan.th2
+input data/Reconciliation-plan.th2
+input data/Glaz_oct_nov_2026-plan.th2
+input data/Glaz-coupe_extend.th
+input data/Glaz-coupe.th2
+input Glaz-maps.th
+
 endsurvey
 

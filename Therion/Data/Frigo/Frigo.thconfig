@@ -290,8 +290,8 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Frigo-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Frigo-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Frigo-plan-tot@Frigo
-# select MC-Frigo-coupe-tot@Frigo
+select MP-Frigo-plan-tot@Frigo
+select MC-Frigo-coupe-tot@Frigo
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Frigo-coupe.pdf 
 export map -o Outputs/Frigo-plan.pdf -layout my_layout

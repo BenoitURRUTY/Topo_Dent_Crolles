@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Cartusiens-coupe.xv
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Cartusiens-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Cartusiens-plan-tot@Cartusiens
+select MP-Cartusiens-plan-tot@Cartusiens
 # select MC-Cartusiens-coupe-tot@Cartusiens
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Cartusiens-coupe.pdf 

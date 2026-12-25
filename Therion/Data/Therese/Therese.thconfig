@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Therese-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Therese-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Therese-plan-tot@Therese
+select MP-Therese-plan-tot@Therese
 # select MC-Therese-coupe-tot@Therese
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Therese-coupe.pdf 

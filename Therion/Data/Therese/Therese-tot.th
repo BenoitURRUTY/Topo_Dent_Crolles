@@ -27,4 +27,8 @@ equate T102-6@Therese_250823 T106-4@Therese_240909  # jonction sur T106-4 [2.0 m
 # --- Bouclages d'après le commentaire TopoDroid et la position (séances absentes de TopoCalc'R)
 equate T48-2@Therese_240826_N T39@Therese_240826_N  # bouclage sur le bout de la MC T39 [0.6 m avant]
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Therese-plan.th2
+input Therese-maps.th
+
 endsurvey

@@ -1,0 +1,16 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-Belvedere-plan-tot -title "Belvedere"
+  SP-Belvedere-1
+  break
+  SP-Belvedere-2
+endmap
+
+map MC-Belvedere-coupe-tot -title "Belvedere"
+  SC-Belvedere-1
+endmap

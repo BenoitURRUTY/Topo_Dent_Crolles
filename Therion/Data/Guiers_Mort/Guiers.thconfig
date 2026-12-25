@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Guiers-Mort-coupe.x
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Guiers-Mort-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Guiers-Mort-plan-tot@Guiers-Mort
+select MP-Guiers-Mort-plan-tot@Guiers-Mort
 # select MC-Guiers-Mort-coupe-tot@Guiers-Mort
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Guiers-Mort-coupe.pdf 

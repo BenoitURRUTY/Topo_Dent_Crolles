@@ -11,4 +11,10 @@ equate tp44@Sureau_230107 tp39-10@Sureau_230107  # bloc marron beau départ à g
 equate tp52@Sureau_230107 tp42-15@Sureau_230107  # bouclage sur 52 [0.8 m avant]
 equate tp39-4-3@Sureau_230107 tp39-6@Sureau_230107  # bouclage sur 39-6 [0.2 m avant]
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Sureau-plan.th2
+input data/Sureau-coupe_extend.th
+input data/Sureau-coupe.th2
+input Sureau-maps.th
+
 endsurvey

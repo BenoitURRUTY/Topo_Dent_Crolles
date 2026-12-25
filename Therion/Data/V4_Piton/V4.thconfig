@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/V4-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/V4-coupe-elevation.xvi 
 
 # Select maps
-# select MP-V4-plan-tot@V4
+select MP-V4-plan-tot@V4
 # select MC-V4-coupe-tot@V4
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/V4-coupe.pdf 

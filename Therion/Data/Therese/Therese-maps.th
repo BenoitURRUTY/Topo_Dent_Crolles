@@ -1,0 +1,68 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-Therese-plan-tot -title "Therese"
+  SP-Therese-1
+  SP-Therese-3
+  SP-Therese-6
+  SP-Therese-8
+  SP-Therese-9
+  SP-Therese-23
+  SP-Therese-24
+  SP-Therese-25
+  SP-Therese-27
+  SP-Therese-30
+  SP-Therese-34
+  SP-Therese-37
+  SP-Therese-41
+  SP-Therese-44
+  SP-Therese-45
+  SP-Therese-46
+  break
+  SP-Therese-2
+  SP-Therese-4
+  SP-Therese-5
+  SP-Therese-10
+  SP-Therese-29
+  SP-Therese-31
+  SP-Therese-39
+  SP-Therese-42
+  break
+  SP-Therese-7
+  SP-Therese-32
+  SP-Therese-40
+  SP-Therese-43
+  SP-Therese-47
+  break
+  SP-Therese-11
+  SP-Therese-33
+  break
+  SP-Therese-12
+  SP-Therese-13
+  SP-Therese-14
+  SP-Therese-35
+  SP-Therese-38
+  break
+  SP-Therese-15
+  SP-Therese-36
+  break
+  SP-Therese-16
+  break
+  SP-Therese-17
+  break
+  SP-Therese-18
+  break
+  SP-Therese-19
+  break
+  SP-Therese-20
+  SP-Therese-21
+  break
+  SP-Therese-22
+  break
+  SP-Therese-26
+  SP-Therese-28
+endmap

@@ -3,4 +3,11 @@ encoding  utf-8
 survey Frigo -title "Frigo"
 
 input data/Frigo_230831.th
+
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Frigo-plan.th2
+input data/Frigo-coupe_extend.th
+input data/Frigo-coupe.th2
+input Frigo-maps.th
+
 endsurvey

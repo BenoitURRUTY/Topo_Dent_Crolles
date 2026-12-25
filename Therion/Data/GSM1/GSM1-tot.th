@@ -3,4 +3,11 @@ encoding  utf-8
 survey GSM1 -title "GSM1"
 
 input data/grosse_super_marmotte_1.th
+
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/GSM1-plan.th2
+input data/GSM1-coupe_extend.th
+input data/GSM1-coupe.th2
+input GSM1-maps.th
+
 endsurvey

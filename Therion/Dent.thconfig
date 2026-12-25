@@ -295,29 +295,47 @@ layout my_layout-coupe
 endlayout  
 
   
+# Mise en page du plan général et de la coupe projetée.
+# Pour retrouver le cartouche et la légende, remplacer my_layout-reseau par my_layout dans l'export.
+layout my_layout-reseau
+  doc-title "Synthèse Dent de Crolles"
+  doc-author "Benoît Urruty"
+  cs UTM31
+  base-scale 1 500
+  scale 1 1000
+  # une seule teinte : les galeries du dessus masquent en partie celles du dessous
+  color map-fg [100 100 80]
+  transparency on
+  opacity 85
+  symbol-hide point station
+  legend off
+  scale-bar 100 m
+endlayout
+
 # 3-EXPORTS   
-# export map -fmt xvi -layout xviexport -o Data/Dent-Crolles-map.xvi
-# export map -proj extended -layout xviexport -fmt xvi -o Data/Dent-Crolles-coupe.xvi
-# export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Dent-Crolles-coupe-elevation.xvi 
+# Base de données : lue aussi par Scripts/Maj_dessin.bat. À garder en premier.
+export database -fmt sql -o Outputs/Dent.sql
 
-# Select maps
-# select MP-Dent-Crolles-plan-tot@Dent-Crolles
-# select MC-Dent-Crolles-coupe-tot@Dent-Crolles
-	 
-# export map -o Outputs/Dent-Crolles-plan.pdf -layout my_layout
-#  export map -proj [elevation 17] -layout my_layout-coupe -o Outputs/Dent-Crolles-coupe.pdf 
-
+# Modèle 3D et filaire, tout le réseau
 export model -o Outputs/Dent-Crolles.lox
-  
-# Export des fichiers ESRI
-export map -proj plan -fmt esri -o Outputs/Dent-Crolles -layout my_layout
 export model -fmt esri -o Outputs/Dent-Crolles 
-
-  
-# Export des fichiers kml
 export model -fmt kml -o Outputs/Dent-Crolles.kml
 
 export cave-list -location on -o Outputs/Synthese_Dent.html  
 export cave-list -output ../Output/cave-list.csv
 
-export database -fmt sql -o Outputs/Dent.sql
+# Fonds pour dessiner
+# export map -fmt xvi -layout xviexport -o Data/Dent-Crolles-map.xvi
+# export map -proj extended -layout xviexport -fmt xvi -o Data/Dent-Crolles-coupe.xvi
+# export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Dent-Crolles-coupe-elevation.xvi 
+
+# Plan : par étages (MP-Dent-plan-etages) ou une cavité après l'autre (MP-Dent-plan-tot)
+select MP-Dent-plan-etages@Dent
+# select MP-Dent-plan-tot@Dent
+export map -proj plan -fmt esri -o Outputs/Dent-Crolles -layout my_layout-reseau
+# long à calculer : mettre un # devant pour s'en passer
+export map -proj plan -layout my_layout-reseau -o Outputs/Dent-Crolles-plan.pdf
+
+# Coupe projetée, regard vers l'est
+select MC-Dent-coupe_elevation-tot@Dent
+export map -proj [elevation 90] -layout my_layout-reseau -o Outputs/Dent-Crolles-coupe_elevation.pdf

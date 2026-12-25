@@ -1,0 +1,49 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-Sureau-plan-tot -title "Sureau"
+  SP-Sureau-1
+  SP-Sureau-2
+  SP-Sureau-3
+  SP-Sureau-8
+  SP-Sureau-17
+  SP-Sureau-18
+  SP-Sureau-19
+  SP-Sureau-24
+  break
+  SP-Sureau-4
+  SP-Sureau-5
+  SP-Sureau-6
+  break
+  SP-Sureau-7
+  SP-Sureau-10
+  SP-Sureau-11
+  break
+  SP-Sureau-9
+  SP-Sureau-13
+  break
+  SP-Sureau-12
+  SP-Sureau-15
+  SP-Sureau-20
+  break
+  SP-Sureau-14
+  SP-Sureau-16
+  SP-Sureau-22
+  break
+  SP-Sureau-21
+  SP-Sureau-23
+  break
+  SP-Sureau-25
+  break
+  SP-Sureau-26
+endmap
+
+map MC-Sureau-coupe-tot -title "Sureau"
+  SC-Sureau-1
+  SC-Sureau-2
+  SC-Sureau-3
+endmap

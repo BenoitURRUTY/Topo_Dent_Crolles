@@ -1,0 +1,14 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-GSM1-plan-tot -title "GSM1"
+  SP-GSM1-1
+endmap
+
+map MC-GSM1-coupe-tot -title "GSM1"
+  SC-GSM1-1
+endmap

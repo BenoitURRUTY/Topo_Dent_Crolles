@@ -58,5 +58,11 @@ equate E15-5-6@Reseau_Des_Excites_220731bis E14@Reseau_Des_Excites_220731bis  # 
 # equate C38-44-4@Chevalier_240608 C38-22-22@Chevalier_240608  # bouclage sur cairn réseau sup [3.0 m]
 # equate A55-1@Chevalier_240608 A63-6@Chevalier_240608  # vers le bas, bouclage grosse galerie [0.8 m]
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input Data/Chevalier-Annette-plan.th2
+input Data/Chevalier-Annette-coupe_extend.th
+input Data/Chevalier-Annette-coupe.th2
+input Chevalier-Annette-maps.th
+
 endsurvey
 

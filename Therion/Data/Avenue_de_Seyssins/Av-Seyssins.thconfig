@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Av-Seyssins-coupe.x
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Av-Seyssins-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Av-Seyssins-plan-tot@Av-Seyssins
+select MP-Av-Seyssins-plan-tot@Av-Seyssins
 # select MC-Av-Seyssins-coupe-tot@Av-Seyssins
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Av-Seyssins-coupe.pdf 

@@ -1,0 +1,15 @@
+encoding utf-8
+# Sens des visées de la coupe développée dessinée dans TopoCalc'R (Dent de Crolles 260926.cav), déduit du dessin.
+# Cavité : GSM1
+centerline
+  extend start 0@grosse_super_marmotte_1
+  extend left 0@grosse_super_marmotte_1 1@grosse_super_marmotte_1
+  extend left 1@grosse_super_marmotte_1 2@grosse_super_marmotte_1
+  extend right 2@grosse_super_marmotte_1 3@grosse_super_marmotte_1
+  extend left 3@grosse_super_marmotte_1 4@grosse_super_marmotte_1
+  extend right 4@grosse_super_marmotte_1 5@grosse_super_marmotte_1
+  extend right 5@grosse_super_marmotte_1 6@grosse_super_marmotte_1
+  extend right 6@grosse_super_marmotte_1 7@grosse_super_marmotte_1
+  extend left 7@grosse_super_marmotte_1 8@grosse_super_marmotte_1
+  # visées hors de la coupe et bouclages : la développée ne doit pas y passer
+endcenterline

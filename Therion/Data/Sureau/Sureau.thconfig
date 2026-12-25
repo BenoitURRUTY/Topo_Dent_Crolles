@@ -290,8 +290,8 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Sureau-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Sureau-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Sureau-plan-tot@Sureau
-# select MC-Sureau-coupe-tot@Sureau
+select MP-Sureau-plan-tot@Sureau
+select MC-Sureau-coupe-tot@Sureau
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Sureau-coupe.pdf 
 export map -o Outputs/Sureau-plan.pdf -layout my_layout

@@ -3,4 +3,9 @@ encoding  utf-8
 survey Commeres -title "Commeres"
 
 input data/Commeres_240902.th
+
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Commeres-plan.th2
+input Commeres-maps.th
+
 endsurvey

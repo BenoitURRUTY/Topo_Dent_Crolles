@@ -9,4 +9,8 @@ input data/V4_Piton_240902.th
 # --- Bouclages et jonctions repris de TopoCalc'R (Dent de Crolles 260926.cav)
 equate Pi0-1@V4_Piton_240902 Pi0-1bis@V4_Piton_240902  # salle entrée basse [0.2 m avant]
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/V4-plan.th2
+input V4-maps.th
+
 endsurvey

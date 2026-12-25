@@ -4,11 +4,14 @@
 coupes_therion : coupes d'un réseau à partir des données existantes.
 
 1) Coupe projetée de tout le réseau (--sans NOM pour écarter une cavité), silhouettes calculées avec les visées et l'habillage :
-     python coupes_therion.py projetee --projet Dent-tot.th --sql Outputs/Dent_stations.sql --azimut 90 -o Coupe_projetee
-2) Coupe développée automatique d'un itinéraire (plus court chemin entre deux stations) :
-     python coupes_therion.py itineraire --sql Outputs/Dent_stations.sql --de Pq0 --a G0 --nom P40-Glaz -o Coupes_developpees
-3) Coupes développées déjà dessinées dans un .cav TopoCalc'R :
-     python coupes_therion.py dessinee "Dent de Crolles 260926.cav" -o Coupes_developpees
+     python coupes_therion.py projetee --sql Outputs/Dent.sql --azimut 90 -o SORTIE/projetee
+2) Coupe développée automatique d'un itinéraire (plus court chemin entre deux stations, --par impose un passage) :
+     python coupes_therion.py itineraire --sql Outputs/Dent.sql --de Pq0 --a G0 --nom Auto_P40-Glaz -o SORTIE/itineraires
+3) Coupes développées déjà dessinées dans un .cav TopoCalc'R, accrochées aux visées du projet :
+     python coupes_therion.py dessinee "Dent de Crolles 260926.cav" --sql Outputs/Dent.sql -o SORTIE/coupes
+
+Puis, pour les ranger dans les cavités :
+     python Scripts/ranger_dessin.py --projetee SORTIE/projetee --itineraires SORTIE/itineraires --coupes SORTIE/coupes
 
 Le .sql vient de « export database -fmt sql » dans Therion.
 Une silhouette automatique donne la hauteur et l'encombrement de la galerie, pas un dessin : elle est à reprendre à la main.
@@ -238,6 +241,9 @@ def projetee(a):
     t = ecrire(S, Q, pre, proj, lambda n: N.nom[n][0][1], "Coupe projetée, regard vers l'azimut %g" % a.azimut, lb)
     d = ["encoding utf-8", "input coupe_%g.th2" % a.azimut, ""] + T.carte("M-Coupe-%g" % a.azimut, S)
     ecrire_fichiers(a.sortie, [("coupe_%g.th2" % a.azimut, t), ("coupe_%g.th" % a.azimut, "\n".join(d))])
+    print("Coupe projetée azimut %g : %d visées, %d scraps, %d stations au plus" % (a.azimut, len(N.leg), len(S), max(len(s["st"]) for s in S)))
+    if not a.projet:            # ranger_dessin.py range ensuite la coupe dans le projet
+        return
     # copie du projet avec l'appel de la coupe
     s = open(a.projet, encoding="utf8", errors="replace").read()
     m, i = re.search(r"^\s*survey\s+(\S+)", s, re.M), s.rfind("endsurvey")
@@ -245,7 +251,6 @@ def projetee(a):
     rel = os.path.relpath(a.sortie, os.path.dirname(os.path.abspath(a.projet))).replace(os.sep, "/")
     open(rac + ".th", "w", encoding="utf8").write(s[:i].rstrip() + "\n\n# Coupe projetée\ninput %s/coupe_%g.th\n\n" % (rel, a.azimut) + s[i:])
     open(rac + ".thconfig", "w", encoding="utf8").write(thconfig(os.path.basename(rac) + ".th", "M-Coupe-%g@%s" % (a.azimut, m[1]), proj, "Outputs/Coupe_projetee_%g" % a.azimut, "Coupe projetée, azimut %g" % a.azimut))
-    print("Coupe projetée azimut %g : %d visées, %d scraps, %d stations au plus" % (a.azimut, len(N.leg), len(S), max(len(s["st"]) for s in S)))
 
 
 def etiquettes(chemin, N, Q, tout=False):
@@ -436,8 +441,45 @@ class Faux:
     pass
 
 
+def extend(cav, c, sql, N, E, par, ordre, s):
+    """Commandes « extend » qui donnent à la coupe développée de Therion la forme de la coupe dessinée.
+    Renvoie aussi le nom, dans le projet, de chaque station qui peut accrocher le dessin."""
+    acc, fam = T.accroche(cav, c, sql, 12)
+    if not fam:
+        raise SystemExit("  %s : cavité introuvable dans le projet" % c["nom"])
+    nn = {b: i for i, L in enumerate(N.nom) for _, b in L}
+    leg = {frozenset(q) for q in N.leg}
+    f = "." + fam
+    loc = lambda q: q[:-len(f)] if q.endswith(f) else q
+    o, place, garde, arbre = [], {}, {}, set()
+    for x in ordre:
+        if x not in acc or acc[x] not in nn:
+            continue
+        b = nn[acc[x]]
+        if not par[x]:
+            o.append("  extend start " + loc(acc[x]))
+            place[b], garde[x] = E[x], acc[x]
+            continue
+        y, i, g = par[x]
+        a_ = nn[acc[y]] if y in garde else None
+        if a_ is not None and b not in place and frozenset((a_, b)) in leg:
+            o.append("  extend %s %s %s" % ("right" if g * s[i] > 0 else "left", loc(acc[y]), loc(acc[x])))
+            place[b], garde[x] = E[x], acc[x]
+            arbre.add(frozenset((a_, b)))
+        elif b in place and abs(place[b] - E[x]) < .6:
+            garde[x] = acc[x]
+    o.append("  # visées hors de la coupe et bouclages : la développée ne doit pas y passer")
+    for q in N.leg:
+        if (q[0] in place or q[1] in place) and frozenset(q) not in arbre and N.fam[q[0]] == N.fam[q[1]] == fam:
+            u, v = (loc(next(m for _, m in N.nom[z] if m.endswith(f))) for z in q)
+            o += ["  extend ignore %s %s" % (u, v), "  extend ignore %s %s" % (v, u)]
+    return ["encoding utf-8", "# Sens des visées de la coupe développée dessinée dans TopoCalc'R (%s), déduit du dessin." % cav.nom,
+            "# Cavité : " + fam, "centerline"] + o + ["endcenterline", ""], garde
+
+
 def dessinee(a):
     cav = T.Cav(a.cav)
+    sql, N = (T.lire_sql(a.sql), Reseau(a.sql)) if a.sql else (None, None)
     COL = T.couleurs(cav)
     noms = dict(q.split("=", 1) for q in a.nom)
     n = 0
@@ -501,7 +543,8 @@ def dessinee(a):
                         W[k].append(math.dist(f.X[k, :2], (q["x"], q["y"])))
             anc = T.largeurs
             T.largeurs = lambda *_: {k: float(np.percentile(q, 50)) for k, q in W.items()}
-            t2, S, _ = T.dessiner(f, d, "CD-" + idn, lambda k: nm[k], a.stations, (), "extended")
+            ext, stat = extend(cav, c, sql, N, E, par, ordre, s) if a.sql else (None, None)
+            t2, S, _ = T.dessiner(f, d, "CD-" + idn, (lambda k: stat.get(ordre[k])) if ext else (lambda k: nm[k]), a.stations, (), "extended")
             T.largeurs = anc
             o = ["encoding utf-8", "# Coupe développée « %s » reprise de %s. Le sens de chaque visée est déduit du dessin." % (nom, cav.nom), 'survey %s -title "%s"' % (idn, nom), "  centerline"]
             rac = [x for x in ordre if not par[x]]
@@ -523,7 +566,10 @@ def dessinee(a):
                     else:
                         o.append("    %s %s 0 0 0" % (nm[idx[y]], nm[idx[x]]))
             o += ["  endcenterline", "", "  input %s.th2" % idn, ""] + T.carte("M-" + idn, S) + ["endsurvey", ""]
-            sortie(a, idn, o, t2, nom)
+            if ext:         # dessin accroché au projet : les visées restent dans leur cavité, on n'écrit que leur sens
+                ecrire_fichiers(a.sortie, [(idn + ".th2", t2), (idn + ".extend", "\n".join(ext)), (idn + ".map", "\n".join(T.carte("M-" + idn, S)))])
+            else:
+                sortie(a, idn, o, t2, nom)
             print("  %2d  %-24s %7d %7d %9.1f m   %d (%s), galerie fermée à %.0f %%" % (n, c["nom"][:24], len(L), len(util), ecart, len(S), idn, 100 * d["couv"]))
 
 
@@ -618,7 +664,7 @@ def main():
     p = argparse.ArgumentParser(description="Coupes Therion à partir des données existantes.")
     s = p.add_subparsers(dest="quoi", required=True)
     q = s.add_parser("projetee")
-    q.add_argument("--projet", required=True)
+    q.add_argument("--projet", help="fichier .th principal : écrire aussi une copie du projet qui appelle la coupe")
     q.add_argument("--azimut", type=float, default=90, help="direction du regard, en degrés")
     q.add_argument("--sans", action="append", default=[], help="cavité à laisser de côté (répétable)")
     q.set_defaults(f=projetee)
@@ -631,6 +677,7 @@ def main():
     e = s.add_parser("dessinee")
     e.add_argument("cav")
     e.add_argument("--nom", action="append", default=[], metavar="N=NOM", help="nom du dessin numéro N (voir la liste affichée) ; NOM vide : ne pas le convertir")
+    e.add_argument("--sql", help="export SQL du projet : accroche la coupe aux visées du projet au lieu de les recopier")
     e.set_defaults(f=dessinee)
     for z in (q, r):
         z.add_argument("--sql", required=True)

@@ -70,4 +70,8 @@ equate Mou31-4@Trou_du_Glaz_261114.Glaz S137@Guiers_Mort_251025.Guiers-Mort  # b
 # equate G91.3@Trou_du_Glaz_241131.Glaz 10-2@Murphy_reconstruit  # raccord présent dans TopoCalc'R
 # equate P65@Pulpite_240920.Pulpite 15-42@Murphy_reconstruit  # 2,1 m dans TopoCalc'R
 
+##### Dessin (rangé par Scripts/ranger_dessin.py) #####
+input Data/Dent-coupe_elevation.th2
+input Dent-maps.th
+
 endsurvey

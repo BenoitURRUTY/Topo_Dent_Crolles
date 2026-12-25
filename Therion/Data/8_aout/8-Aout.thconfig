@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/8-Aout-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/8-Aout-coupe-elevation.xvi 
 
 # Select maps
-# select MP-8-Aout-plan-tot@8-Aout
+select MP-8-Aout-plan-tot@8_aout
 # select MC-8-Aout-coupe-tot@8-Aout
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/8-Aout-coupe.pdf 

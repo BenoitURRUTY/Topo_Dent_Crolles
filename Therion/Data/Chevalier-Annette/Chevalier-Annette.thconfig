@@ -290,8 +290,8 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Chevalier-Annette-c
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Chevalier-Annette-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Chevalier-Annette-plan-tot@Chevalier-Annette
-# select MC-Chevalier-Annette-coupe-tot@Chevalier-Annette
+select MP-Chevalier-Annette-plan-tot@Chevalier
+select MC-Chevalier-Annette-coupe-tot@Chevalier
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Chevalier-Annette-coupe.pdf 
 export map -o Outputs/Chevalier-Annette-plan.pdf -layout my_layout

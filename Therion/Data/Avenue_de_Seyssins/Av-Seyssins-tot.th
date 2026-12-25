@@ -3,4 +3,9 @@ encoding  utf-8
 survey Av-Seyssins -title "Av-Seyssins"
 
 input data/Avenue_de_Seyssins_250420.th
+
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Av-Seyssins-plan.th2
+input Av-Seyssins-maps.th
+
 endsurvey

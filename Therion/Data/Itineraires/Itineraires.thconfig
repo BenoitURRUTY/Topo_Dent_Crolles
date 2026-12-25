@@ -1,0 +1,45 @@
+encoding  utf-8
+
+# 1-SOURCES
+
+source Itineraires-tot.th
+
+# 2-LAYOUT
+
+layout my_layout-coupe
+  doc-title "Dent de Crolles - Itinéraires"
+  doc-author "Benoît Urruty"
+  cs UTM31
+  base-scale 1 500
+  scale 1 1000
+  # une seule teinte : les galeries du dessus masquent en partie celles du dessous
+  color map-fg [100 100 80]
+  transparency on
+  opacity 85
+  symbol-hide point station
+  legend off
+  scale-bar 100 m
+endlayout
+
+# 3-EXPORTS
+# une coupe à la fois : select, export, unselect
+
+select MC-Glaz-Chevalier-coupe-tot@Itineraires
+export map -projection extended -layout my_layout-coupe -o Outputs/Glaz-Chevalier-coupe.pdf
+unselect MC-Glaz-Chevalier-coupe-tot@Itineraires
+
+select MC-Glaz-Guiers_Mort-coupe-tot@Itineraires
+export map -projection extended -layout my_layout-coupe -o Outputs/Glaz-Guiers_Mort-coupe.pdf
+unselect MC-Glaz-Guiers_Mort-coupe-tot@Itineraires
+
+select MC-P40-Glaz-coupe-tot@Itineraires
+export map -projection extended -layout my_layout-coupe -o Outputs/P40-Glaz-coupe.pdf
+unselect MC-P40-Glaz-coupe-tot@Itineraires
+
+select MC-Therese-Guiers_Mort-coupe-tot@Itineraires
+export map -projection extended -layout my_layout-coupe -o Outputs/Therese-Guiers_Mort-coupe.pdf
+unselect MC-Therese-Guiers_Mort-coupe-tot@Itineraires
+
+select MC-Pulpite-Glaz-coupe-tot@Itineraires
+export map -projection extended -layout my_layout-coupe -o Outputs/Pulpite-Glaz-coupe.pdf
+unselect MC-Pulpite-Glaz-coupe-tot@Itineraires

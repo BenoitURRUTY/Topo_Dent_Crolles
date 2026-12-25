@@ -3,4 +3,11 @@ encoding  utf-8
 survey Belvedere -title "Belvedere"
 
 input data/Belvedere_230827.th
+
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Belvedere-plan.th2
+input data/Belvedere-coupe_extend.th
+input data/Belvedere-coupe.th2
+input Belvedere-maps.th
+
 endsurvey

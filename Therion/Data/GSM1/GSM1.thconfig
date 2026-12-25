@@ -290,8 +290,8 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/GSM1-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/GSM1-coupe-elevation.xvi 
 
 # Select maps
-# select MP-GSM1-plan-tot@GSM1
-# select MC-GSM1-coupe-tot@GSM1
+select MP-GSM1-plan-tot@GSM1
+select MC-GSM1-coupe-tot@GSM1
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/GSM1-coupe.pdf 
 export map -o Outputs/GSM1-plan.pdf -layout my_layout

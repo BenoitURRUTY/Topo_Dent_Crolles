@@ -290,8 +290,8 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Galois-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Galois-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Galois-plan-tot@Galois
-# select MC-Galois-coupe-tot@Galois
+select MP-Galois-plan-tot@Galois
+select MC-Galois-coupe-tot@Galois
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Galois-coupe.pdf 
 export map -o Outputs/Galois-plan.pdf -layout my_layout

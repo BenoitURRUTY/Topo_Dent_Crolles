@@ -30,5 +30,9 @@ equate Ca35@Cartusiens_260825 Ca35@Cartusiens_260824
 equate Ca3-5-16@Cartusiens_250826 Ca3-25-1@Cartusiens_250826  # bouclage sur vernis du méandre remontant puit parrallele après tête de [3.8 m avant]
 equate Ca3-6-2@Cartusiens_250826 Ca3-11@Cartusiens_250826  # jonction après l'étroiture des assiettes Ca3-11 [1.0 m avant]
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Cartusiens-plan.th2
+input Cartusiens-maps.th
+
 endsurvey
 

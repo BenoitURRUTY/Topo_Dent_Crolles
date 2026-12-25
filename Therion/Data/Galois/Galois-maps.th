@@ -1,0 +1,16 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-Galois-plan-tot -title "Galois"
+  SP-Galois-1
+  SP-Galois-2
+  SP-Galois-3
+endmap
+
+map MC-Galois-coupe-tot -title "Galois"
+  SC-Galois-1
+endmap

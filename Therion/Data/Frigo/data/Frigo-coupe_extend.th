@@ -1,0 +1,27 @@
+encoding utf-8
+# Sens des visées de la coupe développée dessinée dans TopoCalc'R (Dent de Crolles 260926.cav), déduit du dessin.
+# Cavité : Frigo
+centerline
+  extend start F0@Frigo_230831
+  extend left F0@Frigo_230831 F1@Frigo_230831
+  extend left F1@Frigo_230831 F2@Frigo_230831
+  extend left F2@Frigo_230831 F2-1@Frigo_230831
+  extend right F2@Frigo_230831 F3@Frigo_230831
+  extend left F2-1@Frigo_230831 F2-2@Frigo_230831
+  extend right F3@Frigo_230831 F4@Frigo_230831
+  extend left F2-2@Frigo_230831 F2-3@Frigo_230831
+  extend right F4@Frigo_230831 F5@Frigo_230831
+  extend left F2-3@Frigo_230831 F2-4@Frigo_230831
+  extend right F5@Frigo_230831 F6@Frigo_230831
+  extend right F5@Frigo_230831 F5-1@Frigo_230831
+  extend left F2-4@Frigo_230831 F2-5@Frigo_230831
+  extend right F6@Frigo_230831 F7@Frigo_230831
+  extend right F6@Frigo_230831 F6-1@Frigo_230831
+  extend right F5-1@Frigo_230831 F5-2@Frigo_230831
+  extend right F7@Frigo_230831 F8@Frigo_230831
+  extend right F6-1@Frigo_230831 F6-2@Frigo_230831
+  extend right F6-2@Frigo_230831 F6-3@Frigo_230831
+  extend left F6-3@Frigo_230831 F6-4@Frigo_230831
+  extend left F6-4@Frigo_230831 F6-5@Frigo_230831
+  # visées hors de la coupe et bouclages : la développée ne doit pas y passer
+endcenterline

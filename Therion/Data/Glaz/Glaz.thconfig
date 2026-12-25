@@ -297,8 +297,8 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Glaz-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Glaz-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Glaz-plan-tot@Glaz
-# select MC-Glaz-coupe-tot@Glaz
+select MP-Glaz-plan-tot@Glaz
+select MC-Glaz-coupe-tot@Glaz
 	 
 # export map -projection extended -layout my_layout-coupe -o Outputs/Glaz-coupe.pdf 
 export map -o Outputs/Glaz-plan.pdf -layout my_layout

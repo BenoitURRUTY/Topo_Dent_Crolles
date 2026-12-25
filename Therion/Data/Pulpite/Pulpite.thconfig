@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Pulpite-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Pulpite-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Pulpite-plan-tot@Pulpite
+select MP-Pulpite-plan-tot@Pulpite
 # select MC-Pulpite-coupe-tot@Pulpite
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Pulpite-coupe.pdf 

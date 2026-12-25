@@ -30,4 +30,8 @@ equate Pq58-b9-5@P40_230823 Pq58-b9-22@P40_230823  # vernis plafond, r6 en desso
 equate Pq58-b9-8@P40_230823 Pq58-b9-18a@P40_230823  # vernis départ méandre au pied [0.4 m avant]
 equate Pq17-5@P40_230823 Pq17-11-a7@P40_230823  # marqué, au dessus méandre étroit à fort courant d'air forcé par Loïc [0.2 m avant]
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/P40-plan.th2
+input P40-maps.th
+
 endsurvey

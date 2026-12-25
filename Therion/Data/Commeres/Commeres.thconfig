@@ -290,7 +290,7 @@ export map -proj extended -layout xviexport -fmt xvi -o Data/Commeres-coupe.xvi
 # export map -proj [elevation 17] -layout xviexport -fmt xvi -o Data/Commeres-coupe-elevation.xvi 
 
 # Select maps
-# select MP-Commeres-plan-tot@Commeres
+select MP-Commeres-plan-tot@Commeres
 # select MC-Commeres-coupe-tot@Commeres
 	 
 export map -projection extended -layout my_layout-coupe -o Outputs/Commeres-coupe.pdf 

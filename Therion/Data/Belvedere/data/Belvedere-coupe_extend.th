@@ -1,0 +1,15 @@
+encoding utf-8
+# Sens des visées de la coupe développée dessinée dans TopoCalc'R (Dent de Crolles 260926.cav), déduit du dessin.
+# Cavité : Belvedere
+centerline
+  extend start Be0@Belvedere_230827
+  extend left Be0@Belvedere_230827 Be1@Belvedere_230827
+  extend left Be1@Belvedere_230827 Be2@Belvedere_230827
+  extend left Be2@Belvedere_230827 Be3@Belvedere_230827
+  extend left Be3@Belvedere_230827 Be4@Belvedere_230827
+  extend left Be4@Belvedere_230827 Be5@Belvedere_230827
+  extend right Be5@Belvedere_230827 Be6@Belvedere_230827
+  extend left Be6@Belvedere_230827 Be7@Belvedere_230827
+  extend right Be7@Belvedere_230827 Be8@Belvedere_230827
+  # visées hors de la coupe et bouclages : la développée ne doit pas y passer
+endcenterline

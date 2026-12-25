@@ -11,4 +11,8 @@ input data/Bob_Vouay_260829.th
 equate V58@Bob_Vouay_260829 V58@Bob_Vouay_240926
 equate V66@Bob_Vouay_260829 V66@Bob_Vouay_240926
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Bob_Vouay-plan.th2
+input Bob_Vouay-maps.th
+
 endsurvey

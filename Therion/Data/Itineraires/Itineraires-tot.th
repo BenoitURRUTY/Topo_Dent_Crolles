@@ -1,0 +1,16 @@
+encoding  utf-8
+
+# Coupes développées à cheval sur plusieurs cavités. Leurs visées sont recopiées du réseau :
+# ne pas appeler ce fichier depuis Dent-tot.th, elles seraient comptées deux fois.
+
+survey Itineraires -title "Itinéraires"
+
+  input Data/Glaz-Chevalier.th
+  input Data/Glaz-Guiers_Mort.th
+  input Data/P40-Glaz.th
+  input Data/Therese-Guiers_Mort.th
+  input Data/Pulpite-Glaz.th
+
+  input Itineraires-maps.th
+
+endsurvey

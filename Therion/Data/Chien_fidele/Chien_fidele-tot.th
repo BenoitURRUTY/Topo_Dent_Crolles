@@ -10,4 +10,8 @@ input data/Chien_fidele_260825.th
 # --- Raccords entre séances (même station)
 equate Cf0@Chien_fidele_260825 Cf0@Chien_fidele  # entrée
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Chien_fidele-plan.th2
+input Chien_fidele-maps.th
+
 endsurvey

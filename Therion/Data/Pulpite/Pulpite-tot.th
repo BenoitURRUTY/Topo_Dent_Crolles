@@ -9,5 +9,8 @@ equate P62-9-2@Pulpite_240920 Pu9-4-7@Pulpite_240920
 equate P69@Pulpite_240920 Pu9-14@Pulpite_240920
 equate P48-a15@Pulpite_240920 P51-7-9-1@Pulpite_240920
 
+## Dessins en plan et en coupe (rangés par Scripts/ranger_dessin.py)
+input data/Pulpite-plan.th2
+input Pulpite-maps.th
 
 endsurvey

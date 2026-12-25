@@ -1,0 +1,70 @@
+encoding  utf-8
+
+# Copyright (C) 2026 Benoît Urruty
+# This work is under the Creative Commons Attribution-ShareAlike-NonCommecial License:
+#	<http://creativecommons.org/licenses/by-nc-sa/4.0/>
+
+# de haut en bas : chaque « break » passe à la couche située dessous
+map MP-Pulpite-plan-tot -title "Pulpite"
+  SP-Pulpite-1
+  SP-Pulpite-2
+  SP-Pulpite-8
+  SP-Pulpite-9
+  SP-Pulpite-13
+  SP-Pulpite-15
+  SP-Pulpite-22
+  SP-Pulpite-29
+  SP-Pulpite-32
+  SP-Pulpite-37
+  SP-Pulpite-44
+  break
+  SP-Pulpite-3
+  SP-Pulpite-11
+  SP-Pulpite-12
+  SP-Pulpite-34
+  SP-Pulpite-35
+  break
+  SP-Pulpite-4
+  SP-Pulpite-6
+  SP-Pulpite-17
+  SP-Pulpite-36
+  break
+  SP-Pulpite-5
+  SP-Pulpite-7
+  SP-Pulpite-16
+  SP-Pulpite-20
+  break
+  SP-Pulpite-10
+  SP-Pulpite-24
+  break
+  SP-Pulpite-14
+  SP-Pulpite-18
+  SP-Pulpite-25
+  break
+  SP-Pulpite-19
+  SP-Pulpite-21
+  SP-Pulpite-23
+  SP-Pulpite-26
+  break
+  SP-Pulpite-27
+  SP-Pulpite-33
+  SP-Pulpite-39
+  break
+  SP-Pulpite-28
+  SP-Pulpite-38
+  break
+  SP-Pulpite-30
+  SP-Pulpite-40
+  SP-Pulpite-43
+  SP-Pulpite-45
+  break
+  SP-Pulpite-31
+  SP-Pulpite-46
+  break
+  SP-Pulpite-41
+  break
+  SP-Pulpite-42
+  SP-Pulpite-47
+  break
+  SP-Pulpite-48
+endmap
